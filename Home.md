@@ -6,4 +6,14 @@ Pretty Secure Cloud ist eine Client-Seitige Applikation welche die Möglichkeit 
 ## TBZ Modul 426 
 Im Auftrag von der Technischen Berufsschule Zürich erhielten wir im Modul 426 (Agile Softwareentwicklung) den Auftrag, 2 grössere Gruppen von Entwicklern zusammenzustellen und die Vorgehensweise "Scrum" für das Produktmanagement zu vollziehen. Zusätzlich wurde uns die Idee von der Pretty Secure Cloud vorgegeben und wir beschlossen in der Klasse eine Desktop-Applikation und eine Smartphone-Applikation zu entwickeln. Dieses Vorgehen ergab 2 Gruppen, die Smartphone-Gruppe entwickelte mit C#, die Desktop-Gruppe mit Java. Als zusätzliche Projektmanagement-Herausforderung müssen die beiden Applikationen kompatibel miteinander sein.
 
+## Team
+Das Team besteht aus 8 Software-Entwicklern und einem Produkt-Owner. Die Rollenverteilung orientiert sich am Scrum-Vorgehen und 3 Layern. (Daten-Layer, Business-Layer & GUI-Layer)
+
+### Produkt Owner
+Vor/-Nachname  :  André Frey<br>
+Beruf          :  TBZ-Lehrer<br>
+Funktion       :  <br>
+André Frei ist in diesem Projekt der Product Owner und somit unser Auftragsgeber. 
+
+
  

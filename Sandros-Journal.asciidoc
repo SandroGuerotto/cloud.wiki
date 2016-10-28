@@ -16,9 +16,12 @@ Version 1.0, 28.10.2016
 
 == 06.09.2016
 === Init Commit, Repo erstellt
+Entwickler eingeladen
 
 == 20.09.2016
-=== Alle xml Files erstellt und die dazugehörigen Eventhandler
+===  FXML erstellt und Eventhandler
+Alle xml Files erstellt und die dazugehörigen
+Eventhandler
 
 == 23.09.2016
 === DataScreen entworfen

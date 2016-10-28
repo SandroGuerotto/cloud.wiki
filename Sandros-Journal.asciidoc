@@ -143,5 +143,6 @@ Ressourcen müssen von Anfang an in der
 richtigen Grössen hochgeladen werden, wir haben jetzt das Problem, dass des
 Repo über 200MB gross ist, da immer wieder die Bilder neu gespeichert wurden.
 Tatsächliche src grösse 20MB.
+Es gibt fehler beim Commit: immer wieder wurden Zeilen als Addition/Deletion markiert, obwohl man gar nichts verändert hat bzw. nicht das komplett Dokument. Somit ist die Statistik fehlerhaft
 
 

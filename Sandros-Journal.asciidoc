@@ -4,7 +4,7 @@ Sandro Guerotto
 Version 1.0, 28.10.2016
 
 == Info
-[width="50%" frame="none" grid="none"]
+[width="75%" frame="none" grid="none"]
 |====================
 | Projekt |  http://https://github.com/SandroGuerotto/cloud[PrettySecureCloud]
 | Entwickler | Sandro Guerotto

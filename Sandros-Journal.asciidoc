@@ -4,13 +4,16 @@ Sandro Guerotto
 Version 1.0, 28.10.2016
 
 == Info
-*  Projekt      : http://https://github.com/SandroGuerotto/cloud[PrettySecureCloud]
-* Entwickler    : Sandro Guerotto
-* Scrumteam     : GUI, Business Logik
-* Scrumtool     : https://www.targetprocess.com/[Target Process]
-* Umgebung      : IntelliJ, Windows 8
-* Java Version  : Java 8 Update 110
-* Java GUI      : JavaFX8, JFoenix
+[width="50%" frame="none" grid="none"]
+|====================
+| Projekt |  http://https://github.com/SandroGuerotto/cloud[PrettySecureCloud]
+| Entwickler | Sandro Guerotto
+| Scrumteam |  GUI, Business Logik
+| Scrumtool | https://www.targetprocess.com/[Target Process]
+| Umgebung | IntelliJ, Windows 8 
+| Java Version | Java 8 Update 110
+| Java GUI | JavaFX8, JFoenix 
+|====================
 
 
 == 06.09.2016

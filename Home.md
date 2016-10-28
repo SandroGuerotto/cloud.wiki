@@ -18,5 +18,5 @@ André Frei ist in diesem Projekt der Product Owner und somit unser Auftragsgebe
 ## Scrum Master
 
 
-## Journale
+## Journal
 [Sandros Journal](https://github.com/SandroGuerotto/cloud/wiki/Sandros-Journal)

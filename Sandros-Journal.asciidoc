@@ -2,7 +2,6 @@ Sandros Lernjournal
 ==================
 Sandro Guerotto
 Version 1.0, 28.10.2016
-:toc:
 
 == Info
 *  Projekt      : http://https://github.com/SandroGuerotto/cloud[PrettySecureCloud]

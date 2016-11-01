@@ -5,12 +5,19 @@ Unsere Implementation orientiert sich nach dem MVC-Prinzip und hat sich somit in
 * GUI / View
 
 ## Softwarestruktur
-**Controller**
+### Controller
 Hier werden alle Controller reingelegt welche effektiv an der Business-Logik teilnehmen.
-**Exception**
+### Exception
 Hier werden alle Exceptionklassen eingepflegt welche von uns kreiert werden.
-**Handler**
+### Handler
 Im Package Handler werden alle Eventhandler abgelegt welche auf Benutzereingaben reagieren GUI
-**Message**
+### Message
 Hier werden alle Klassen für die Übermittlung von Feedback-Informationen an den Benutzer abgelegt.
-**Model**
+### Model
+Hier werden die Klassen abgelegt welche für die Datenhaltung zuständig sind oder für die Datenmanipulation bzw. Datentransfer.
+### org.datacontract.schemas...
+Durch die Erstellung des Web Serviceclients wurden 3 Klassen generiert welche die Daten der Datenbank repräsentieren.
+### org.tempuri
+Die Klassen für die Http-Requests welche notwendig sind für die Kommunikation mit dem Datenbankserver.
+### View
+

@@ -9,6 +9,18 @@ Im Auftrag von der Technischen Berufsschule Zürich erhielten wir im Modul 426 (
 ## Team
 Das Team besteht aus 8 Software-Entwicklern und einem Produkt-Owner. Die Rollenverteilung orientiert sich am Scrum-Vorgehen und 3 Layern. (Daten-Layer, Business-Layer & GUI-Layer)
 
+== Info
+[width="100%" frame="none" grid="none"]
+|====================
+| Projekt |  http://https://github.com/SandroGuerotto/cloud[PrettySecureCloud]
+| Entwickler | Sandro Guerotto
+| Scrumteam |  GUI, Business Logik
+| Scrumtool | https://www.targetprocess.com/[Target Process]
+| Umgebung | IntelliJ, Windows 8 
+| Java Version | Java 8 Update 110
+| Java GUI | JavaFX8, JFoenix 
+|====================
+
 == Produkt Owner
 [width="100%" frame="none" grid="none"]
 |====================

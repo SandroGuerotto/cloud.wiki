@@ -20,4 +20,6 @@ Durch die Erstellung des Web Serviceclients wurden 3 Klassen generiert welche di
 ### org.tempuri
 Die Klassen für die Http-Requests welche notwendig sind für die Kommunikation mit dem Datenbankserver.
 ### View
-
+Hier kommen alle Klassen und Dateien hinein welche für das GUI nötig sind hinein. (Nur anzeige)
+### Whitebox
+Im Whitebox-Package kommen alle JUnit Tests hinein.

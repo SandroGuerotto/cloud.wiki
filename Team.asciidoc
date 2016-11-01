@@ -1,0 +1,46 @@
+## Team
+Das Team besteht aus 8 Software-Entwicklern und einem Produkt-Owner. Die Rollenverteilung orientiert sich am Scrum-Vorgehen und 3 Layern. (Daten-Layer, Business-Layer & GUI-Layer)
+
+== Produkt Owner
+[width="100%" frame="none" grid="none"]
+|====================
+| Vor/-Nachname|  André Frey
+| Beruf| TBZ-Lehrer
+| Funktion | André Frei ist in diesem Projekt der Product Owner und somit unser Auftragsgeber. 
+|====================
+
+== Scrum Master
+[width="100%" frame="none" grid="none"]
+|====================
+| Vor/-Nachname|  Burim Cakolli
+| Beruf| Lernender Informatiker Applikationsentwicklung 3. Lehrjahr
+| Layerzuteilung | Model/Data
+| Funktion | Burim Cakolli übernimmt die Aufgabe des Scrum-Masters und leitet somit die Meetings. Zusätzlich liegt die Verantwortung bei der Kommunizierung mit dem Smartphoneteam bei ihm. Die Datenhaltung respektive Speicherung erfolgt ebenfalls in seiner Verantwortung. Somit stellt er Funktionen für den Datenbankzugang zur Verfügung.
+|====================
+
+== Team-Mitglied
+[width="100%" frame="none" grid="none"]
+|====================
+| Vor/-Nachname|  Tim Meier
+| Beruf| Lernender Informatiker Applikationsentwicklung 3. Lehrjahr
+| Layerzuteilung | Model/Data
+| Funktion | Tim Meier übernimmt die Verantwortung für die Verschlüsselungstechnik und spricht diese ebenfalls mit dem anderen Team ab. Er bietet alle Methoden für die Ver- und Entschlüsselung an. 
+|====================
+
+== Team-Mitglied
+[width="100%" frame="none" grid="none"]
+|====================
+| Vor/-Nachname|  Sandro Guerotto
+| Beruf| Lernender Informatiker Applikationsentwicklung 3. Lehrjahr
+| Layerzuteilung | GUI/Business Logik
+| Funktion | Sandro Guerotto übernimmt die Verantwortung bezüglich der GUI-Elemente und bindet diese mit der Businesslogik mit ein.
+|====================
+
+== Team-Mitglied
+[width="100%" frame="none" grid="none"]
+|====================
+| Vor/-Nachname|  Toshiki Hennig
+| Beruf| Lernender Informatiker Applikationsentwicklung 3. Lehrjahr
+| Layerzuteilung | GUI
+| Funktion | Toshiki Hennig übernimmt die Verantwortung bezüglich der GUI-Elemente welche mit den Benutzereinstellungen zu tun haben inklusive Login für den gewünschten Cloud-Dienst.
+|====================

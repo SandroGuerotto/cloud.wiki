@@ -4,28 +4,28 @@ Um die Daten der Benutzer für beide Teams (Desktop & Smartphone) zur Verfügung
 ### tbl_User
 [width="100%" frame="none" grid="none"]
 |====================
-| id_User |  int IDENTITY
-| username | varchar(100)
-| email | varchar(100)
-| password | varchar(100)
-| encryptionkey | varchar(max)
+| id_User |  int IDENTITY | Ist die ID von unserem Benutzer. 
+| username | varchar(100) | Der Benutzername vom Benutzer welcher für das Login gebraucht wird.
+| email | varchar(100) | Die Emailadresse vom Benutzer um Kontakt mit Ihm aufnehmen zu können.
+| password | varchar(100) | Das Passwort mit dem sich der Benutzer in die Applikation einloggen kann.
+| encryptionkey | varchar(max) | Der persönliche Schlüssel vom Benutzer mit welchem er seine Dateien Ent & Verschlüsseln kann.
 |====================
 
 ### tbl_Service
 [width="100%" frame="none" grid="none"]
 |====================
-| id_Service |  int IDENTITY
-| name | varchar(100)
-| appkey | varchar(500)
-| appsecret | varchar(500)
+| id_Service |  int IDENTITY | Ist die ID von dem angebotenem Cloudservice. Beispielsweise 1 für "Dropbox".
+| name | varchar(100) | Der Name des Cloudservices beispielsweise "Dropbox"
+| appkey | varchar(500) | Der Schlüssel um die externe API in unsere Applikation zu gebrauchen.
+| appsecret | varchar(500) | Der zweite benötigte Schlüssel um die externe API in unsere Applikation zu gebrauchen.
 |====================
 
 ### tbl_User_Service
 [width="100%" frame="none" grid="none"]
 |====================
-| id_User_Service |  int IDENTITY
-| name | varchar(500)
-| token | varchar(500)
-| fk_User | int
-| fk_Service | int
+| id_User_Service |  int IDENTITY | Ist die ID von der Verbindung zwischen dem Benutzer und seinem Clouddienst.
+| name | varchar(500) | Der Benutzer vergibt seiner Verbindung einen spezifischen Namen.
+| token | varchar(500) | Der Token für die API um auf die Dateien des Nutzers zugreifen zu können.
+| fk_User | int | Die ID des Benutzers/ als Fremdschlüssel
+| fk_Service | int | Die ID des Services beziehungsweise genutzten API
 |====================

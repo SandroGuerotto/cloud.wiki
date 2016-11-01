@@ -16,6 +16,11 @@ Funktion       :  <br>
 André Frei ist in diesem Projekt der Product Owner und somit unser Auftragsgeber. 
 
 ## Scrum Master
+Vor/-Nachname  :  Burim Cakolli<br>
+Beruf          :  Lernender Informatiker Applikationsentwicklung 3. Lehrjahr
+Layerzuteilung :  Model/Data
+Funktion       :  <br> 
+Burim Cakolli übernimmt die Aufgabe des Scrum-Masters und leitet somit die Meetings. Zusätzlich liegt die Verantwortung bei der Kommunizierung mit dem Smartphoneteam bei ihm. Die Datenhaltung respektive Speicherung erfolgt ebenfalls in seiner Verantwortung. Somit stellt er Funktionen für den Datenbankzugang zur Verfügung.
 
 
 ## Journal

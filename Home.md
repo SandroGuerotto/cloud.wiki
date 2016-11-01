@@ -9,11 +9,14 @@ Im Auftrag von der Technischen Berufsschule Zürich erhielten wir im Modul 426 (
 ## Team
 Das Team besteht aus 8 Software-Entwicklern und einem Produkt-Owner. Die Rollenverteilung orientiert sich am Scrum-Vorgehen und 3 Layern. (Daten-Layer, Business-Layer & GUI-Layer)
 
-### Produkt Owner
-Vor/-Nachname  :  André Frey<br>
-Beruf          :  TBZ-Lehrer<br>
-Funktion       :  <br>
-André Frei ist in diesem Projekt der Product Owner und somit unser Auftragsgeber. 
+== Produkt Owner
+[width="100%" frame="none" grid="none"]
+|====================
+| Vor/-Nachname|  André Frey
+| Beruf| TBZ-Lehrer
+| Funktion |  
+| André Frei ist in diesem Projekt der Product Owner und somit unser Auftragsgeber. 
+|====================
 
 ## Scrum Master
 Vor/-Nachname  :  Burim Cakolli<br>

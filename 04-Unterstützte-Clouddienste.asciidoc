@@ -1,0 +1,6 @@
+## Dropbox
+Der Clouddienst Dropbox wird von unserer Applikation unterstützt und kann somit für das Ver-/ & Entschlüsselungsverfahren genutzt werden. Hierfür wird die API von Dropbox selber verwendet.
+
+## Google Drive
+Comming soon... :sweat_smile: 
+

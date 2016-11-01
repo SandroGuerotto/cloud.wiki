@@ -1,3 +1,31 @@
 ## Zentrale Datenbank
-Um die Daten der Benutzer für beide Teams (Desktop & Smartphone) zur Verfügung zu stellen, einigten wir uns auf einen gemeinsamen Datenbankserver.
+Um die Daten der Benutzer für beide Teams (Desktop & Smartphone) zur Verfügung zu stellen, einigten wir uns auf einen gemeinsamen Datenbankserver. Im unteren Abschnitt werden nun die Tabellen der Datenbank gelistet.
 
+### tbl_User
+[width="100%" frame="none" grid="none"]
+|====================
+| id_User |  int IDENTITY
+| username | varchar(100)
+| email | varchar(100)
+| password | varchar(100)
+| encryptionkey | varchar(max)
+|====================
+
+### tbl_Service
+[width="100%" frame="none" grid="none"]
+|====================
+| id_Service |  int IDENTITY
+| name | varchar(100)
+| appkey | varchar(500)
+| appsecret | varchar(500)
+|====================
+
+### tbl_User_Service
+[width="100%" frame="none" grid="none"]
+|====================
+| id_User_Service |  int IDENTITY
+| name | varchar(500)
+| token | varchar(500)
+| fk_User | int
+| fk_Service | int
+|====================

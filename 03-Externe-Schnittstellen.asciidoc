@@ -1,0 +1,3 @@
+## Zentrale Datenbank
+Um die Daten der Benutzer für beide Teams (Desktop & Smartphone) zur Verfügung zu stellen, einigten wir uns auf einen gemeinsamen Datenbankserver.
+

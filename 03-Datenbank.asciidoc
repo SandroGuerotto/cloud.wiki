@@ -1,5 +1,5 @@
 ## Zentrale Datenbank
-Um die Daten der Benutzer für beide Teams (Desktop & Smartphone) zur Verfügung zu stellen, einigten wir uns auf einen gemeinsamen Datenbankserver. Im unteren Abschnitt werden nun die Tabellen der Datenbank gelistet.
+Um die Daten der Benutzer für beide Teams (Desktop & Smartphone) zur Verfügung zu stellen, einigten wir uns auf einen gemeinsamen Microsoft SQL Datenbankserver. Im unteren Abschnitt werden nun die Tabellen der Datenbank gelistet.
 
 ### tbl_User
 [width="100%" frame="none" grid="none"]

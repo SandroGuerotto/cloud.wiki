@@ -8,4 +8,5 @@ Im Auftrag von der Technischen Berufsschule Zürich erhielten wir im Modul 426 (
 
 ## Journale
 [Sandros Journal](https://github.com/SandroGuerotto/cloud/wiki/Sandros-Journal)
+
 [Sasas Journal](https://github.com/SandroGuerotto/cloud/wiki/Sasas-Lernjournal)

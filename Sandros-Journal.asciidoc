@@ -1,1 +1,254 @@
-Coming soon
+Sandros Lernjournal
+==================
+Sandro Guerotto
+Version 1.0, 28.10.2016
+
+== Info
+
+[width="50%" frame="none" grid="none"]
+|====================
+| Projekt |  http://https://github.com/SandroGuerotto/cloud[PrettySecureCloud]
+| Entwickler | Sandro Guerotto
+| Scrumteam |  GUI / Business Logik
+| Scrumtool | https://www.targetprocess.com/[Target Process]
+| Umgebung | IntelliJ, Windows 8.1 
+| Java Version | Java 8 Update 110
+| Java GUI | JavaFX8, JFoenix 
+|====================
+
+
+== 06.09.2016
+=== Init Commit, Repo erstellt
+Ich habe zu Bedinn des Projekts das Repository erstellt und alle Teammitglieder eingeladen.
+Das Erstellen selbst war nicht schwierig. Doch bis die meisten Mitglieder hatten beim Clone schon Probleme gehabt. Mit IntelliJ geht das sehr einfach, das der Editor schon eine VCS eingebunden hat(Eclipse Neon auch). Zur Sicherheit benutze ich noch Git Tortoise. Ein Programm welches mit einem GUI die GitHubfunktionen verarbeitet.
+
+Als Editor nutze ich IntelliJ, da es sehr gute Funktionen bietet und dazu eine eingebaute VCS(Version Control System).
+
+== 20.09.2016
+===  FXML erstellt und Eventhandler
+Zu Beginn erstellte ich die ersten Packages und Klassen um eine grobe Datenstruktur zu haben.
+Im späteren Verlauf des Projekts wurde die Struktur genauer definiert. 
+Für das GUI habe ich 3 Files eingeplant(Login, Home, Data) und jeweil die dazugehörigen Eventhandler.
+
+
+== 23.09.2016
+=== DataScreen entworfen
+Da ich das erste Mal mit einer Tableview arbeite, informierte ich mich erstmal wie die Daten übergeben werden und was mir Methoden zur Verfügung gestellt werden.
+Für die Spalten muss ein Klasse ertellt werden, welche die Daten welche angezeigt werden haltet. Diese werden mit Properties gesichert.
+[source, java]
+----
+public class Data {
+
+    private StringProperty data_name; 
+    
+    public void setdata_name(String value) {
+        this.data_nameProperty().set(value);
+    }
+
+    public String getdata_name() {
+        return this.data_nameProperty().get();
+    }
+
+    public StringProperty data_nameProperty() {
+        if (this.data_name == null) {
+            this.data_name = new SimpleStringProperty(this, "data_name");
+        }
+
+        return this.data_name;
+    }
+}
+----
+
+Im Handler müssen die Spalten mittels einer CellValueFactory an die einzelnen Variablen gebunden werden.
+[source,]
+----
+@FXML
+private TableColumn<Data, String> col_name;
+col_name.setCellValueFactory(new PropertyValueFactory<Data, String>("data_name"));
+----
+
+Danach muss nur noch eine Liste geladen werden, welche mit unseren Datenklasse(hier Data) gefüllt ist. Zum Testen habe ich im Handler Dummydaten erstellt, um zu sehen, wie sich die Tabelle verhält.
+
+Damit jede einzelne Zeile ein Download-Icon hat und auch heruntergeladen werden, musste eine eigene Zelle(ButtonCell) für die Zeilen erstellt werden. Diese eigene Zelle beinhaltet einen Knopf, der den Download einer Datei startet.
+
+Zum Schluss habe ich die https://icomoon.io/app/#/select[Icons] hochgeladen, welche gebraucht werden.
+
+== 24.09.2016
+=== Starter für GUI 
+Da es momentan nur GUI-Starter und GUI gibt, hat es noch keinen richtigen App Starter oder  Starter für die jeweiligen GUIs. Ich habe nun für die drei GUIs drei unterschiedliche Starter erstellt. Da Toshiki und ich die gleiche Starterdatei genutzt haben, gab es immer wieder Konflikte mit der Version.
+In den Starter habe ich dann auch gleich die Eigenschaften festgelegt. 
+
+Im DataScreen werden nun auch die Funktionen angezeigt, welche wir unterstützen möchten. Sie werden auch dynamisch angezeigt(J nachdem ob eine Datei ausgewählt wurde).
+
+== 27.09.2016
+=== Drag'n'Drop
+Damit das Progamm einen LoginScreen hat, habe ich provisorisch ein GUI erstellt mit einem Knopf.
+Sonst wurde der Screen gar nie aufgerufen und somit stimmte der Verlauf auch nicht mehr.
+Eine simple Verbindung zwischen den drei GUIs ist nun vorhanden.
+
+Ich habe mir vorgenommen, dass auch Dateien via Drap'n'Drop hochgeladen werden können. Diese Funktion erwies sich als recht einfach. Grundsätzlich müssen nur auf die Stage zwei Listener hören und das File weitergeben an den Controller.
+
+Zuerst muss erfasst werden ob etwas in das Fenster gezogen(Drag) wird.
+[source, java]
+----
+scene.setOnDragOver(event -> {
+    Dragboard db = event.getDragboard();
+    if (db.hasFiles()) {
+        event.acceptTransferModes(TransferMode.COPY);
+    } else {
+        event.consume();
+    }
+});
+----
+Danach wird das Event bei loslassen(Drop) registriert und an den Controller weitergeleitet, welcher dann das File weiter verarbeitet. In unserem Fall lädt der Controller via Dropbox-Anbindung die Datei(en) hoch.
+[source, java]
+----
+scene.setOnDragDropped(event -> {
+    Dragboard db = event.getDragboard();
+    boolean success = false;
+    if (db.hasFiles()) {
+        success = true;
+        controller.upload_data(db.getFiles(), eventhandlerDataScreen);
+    }
+    event.setDropCompleted(success);
+    event.consume();
+});
+----
+
+
+== 02.10.2016 
+=== Nachrichten erstellt
+Im letzen Modul hat mein Team mit Errorcodes gearbeitet, welche zurückgegeben werden, wenn etwas schiefgelaufen ist. Diese wurde dann auf dem Bildschirm angezeigt.
+Jedoch haben wir beschlossen dieses Mal mit Exceptions zu arbeiten. Der Vorteil dabei ist, es muss nur ein Mal die Nachricht bestimmt werden(in der eigenen Exception) und die Exception kann über mehrer Methoden geworfen werden. Diese System funktionierte am Anfang sehr gut. 
+http://https://github.com/SandroGuerotto/cloud/wiki/06-Exception-Handling[Exception Handling]
+
+Für die Farben der jeweiligen Error/Success/Warning/Info Nachricht nahm ich die vom letzten Mal. Sie sind unauffällig und passen zu unserem Design.
+
+== 03.10.2016
+=== Responsive und HomeScreen Improvement
+Beim HomeScreen wird die aktuelle Zeit angezeigt. Dazu soll ein Gruss nach Tageszeit realisiert werden(09:20 Guten Morgen). Mit einer separaten Klasse, wird das Lable aktualisiert. 
+Die Aktualisierung erfolgt alle zwei Sekunden. Dabei wird die neue Zeit geholt und entschieden welcher Gruss gesetzt werden muss.
+
+Das statische Objekt Calendar hält die aktuellen Daten(Datum, Zeit). Diese müssen dann nur noch in Stunden formatiert, werden damit entschieden werden kann, ob es Morgen oder Abend ist.
+[source, java]
+----
+if (getTimeOfDay() >= 4 && getTimeOfDay() < 12) {
+    setText("Guten Morgen, ");
+}
+----
+
+Wird das Fenster kleiner gezogen, werden die Knöpfe verschoben und es sieht unschön aus. Mit einem Listener auf die Grösse des Fensters(75%) entscheide ich, ob die Knöpfe verschwinden und ein Dropdown Knopf angezeigt werden soll.
+[source, java]
+----
+pane_data.widthProperty().addListener((observableValue, oldSceneWidth, newSceneWidth) -> {
+    pane_flowcontroll.setVisible(false);
+});
+----
+
+
+== 04.10.2016
+=== Starter überarbeitet
+Momentan erstellt der Starter vom Login den Controller. Um die Logik zum Aufrufen der GUIs zu zentralisieren, wird der Controller zuerst erstellt und erst danach das Login. Somit entscheidet der Controller zentral wann welche Oberfläche angezeigt werden muss. Die primaryStage wird einmal erstellt und wird dann von den anderen drei GUI genutzt. Das Wechseln zwischen den einzelnen Oberflächen geschieht nun auch flüssiger. Vorher wurde das Fenster komplett geschlossen und neu erstellt.
+[IMPORTANT]
+====
+Wichtig dabei ist: das es nur eine Klasse gibt die von Application erbt.
+====
+
+Bei kopieren/klonen des Repository gab es immer wieder Probleme. Grund war, dass die Editor spezifischen Dateien mit hochgeladen wurde und bei viele zu Problemen führt. Obwohl im .gitignore diese Dateien extra nicht berücksichtigt, wurden sich hochgeladen. Ich habe gemerkt, dass ich jetzt bei jedem Push meine eigenen Dateien rausnehme.
+
+=== Skype Meeting
+Heute war auch unser erstes Skype Meeting. Der Productowner war dabei auch anwesend und hat bei unsere Demo zugeschaut. Vor dem Meeting(Developer only) wurden noch Fehler besprochen bzw. behoben.
+Im Meeting wurde auch erstmals die Verschlüsselungsmethode angesprochen. Eine asynchrone Verschlüsselung wird genutzt.
+
+
+
+== 06.10.2016
+=== Daten von Dropbox anzeigen
+Bei Toshiki kam das Programm irgendwann zum "OutofMemory Heap Space". Nach einer Analyse stellte sich heraus, das der zuvor eingefügt Code, welcher eine Verbindung zu unserem Datenbankserver erstellt, nie komplett beendet wird.
+Mit einem einfachen Prozesskill habe ich dieses Problem behoben.
+[source, java]
+----
+public void kill(){
+    Platform.exit();
+    System.exit(0);
+}
+----
+Damit die Nachrichten noch ein bisschen aussagekräftiger wirken, weden sie nun auch mit einem kleinen Icon angezeigt.
+
+Die Dropboxklasse wurde bereit in eine testfähide Version gebracht. Jetzt werden die Daten von der Dropbox geladen und im der Tabelle angezeigt. Die Implementierung war sehr einfach, da die zuständige Person sehr gute Arbeit geleistet hat.
+
+== 07.10.2016
+=== Responsive Tabelle
+Im ersten Teil habe ich bereits die Knöpfe durch ein Dropdown ersetzt. Nun habe ich eine Methode gefunden, wie ich die Spaltenbreite in Prozent angeben kann. Dazu dient ein eigenen GUI Element, welches die Grösse selbstständig anpasst. Nachteil dabei ist, dass der Scenebuilder diese Element nicht mehr erkennt.
+
+Die zuständige Person für die Downloadfunktion hat in dieser gesamten Zeit keine Arbeit gezeigt. Darum habe ich zum Testen der Downloadfunktion selber erstellt. Dies ging sehr schnell, da die Core API von Dropbox mit einem Beispiel gut dokumentiert wurde.
+
+== 09.10.2016
+=== Skype Meeting
+Diese Meeting war für Developer only.
+Im Meeting wurde der aktuelle Stand präsentiert und besprochen wie es weiter geht.
+
+== 18.10.2016
+=== LoginScreen
+Nachdem Meeting begann ich mit dem LoginScreen. Die zuständige Person hat in dieser gesamten Zeit nichts vorgezeigt und die Login- / Registrierungsmethoden müssen getestet werden. Ich habe mich im Internet informiert und habe ein schönes Material Design gefunden.
+Diese Bibliothek muss eingebunden werden und kann danach genutzt werden. Diese Bibliothek werde ich auch in zukünftigen Projekten nutzen.
+
+=== Skype Meeting
+Das Meeting fand mit drei Entwickler statt. Es wurde besprochen, dass dringend ein Login erstellt werden muss. Die Verbindung zu dem Server wurde vorgestellt und mit dem Controller verbunden werden.
+
+== 19.10.2016
+=== Login verbunden
+Gester habe ich das GUI entworfen um heute die Login- / Registrierungsmethoden einzubinden. Die Implementierung der Methoden war hervorragend von der zuständigen Person umgesetzt. Ich musste nur die einzelnen Methoden vom Controller aufrufen und noch die Exceptions verarbeiten.
+Bevor der Benutzer sich anmelden / registrieren kann, müssen alles Felder ausgefüllt werden.
+
+== 21.10.2016
+=== Repository zu gross
+Login fertig, mit Nachrichten etc. Bilder
+für Homescreen waren ca. 100MB gross. verkleinert.
+Blockieren download komplette Ordner(Dbx
+kann dass auch nicht), Für Toshiki : Homescreen dynamisch button erstellen(Service anzeigen)
+
+== 24.10.2016
+=== Duplizieren  von Einträge
+– neue Bilder, versucht duplizieren von
+Einträge zu verhindert(tableview)
+
+=== Skype Meeting
+Besprechen vorgehen und allfällige
+verbesserungen auf Sprintende, Zusammenfügen des Codes
+
+== 25.10.2016
+=== Code clean up
+Code clean up und kommentare(Lambda,
+intellij erkennt) Zuhause: Problem Duplizieren gefunden:
+tableview.observablelist fügt selber die Daten hinzu obwohl die List gelöscht
+und neu befüllt wird.
+
+=== Skype Meeting
+Sprintplaning, erstellung Tasks, Fragen geklärt
+
+== 01.10.2016
+=== Mutlithreading Up- / Download
+
+== 02.10.2016
+=== Multihreading Login
+
+
+== Fazit
+Projekt konnte auch in einem ausgewählten
+5er Team realisiert werden, da wir(die die wirklich effizient gearbeitet haben)
+immer warten mussten bzw. dann selber die Arbeit erledigten. Die
+Teammitglieder, welche nichts/sehr wenig beigetragen haben, nennen wir
+Potatoes.
+
+Bei Projektstart direkt das .gitignore
+richtig aufsetzen und keine Editordaten hochladen. 
+
+Ressourcen müssen von Anfang an in der
+richtigen Grössen hochgeladen werden, wir haben jetzt das Problem, dass des
+Repo über 200MB gross ist, da immer wieder die Bilder neu gespeichert wurden.
+Tatsächliche src grösse 20MB.
+
+Exceptionroot-klasse selber erstellen, damit dann alle Exception von dieser erben können. 
+
+

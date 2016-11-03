@@ -185,7 +185,7 @@ Die zuständige Person für die Downloadfunktion hat in dieser gesamten Zeit kei
 == 09.10.2016
 === Skype Meeting
 Diese Meeting war für Developer only.
-Im Meeting wurde der aktuelle Stand präsentiert und besprochen wie es weiter geht.
+Im Meeting wurde der aktuelle Stand präsentiert und geplant wie es weiter geht. Allfällige Probleme wurden besprochen.
 
 == 18.10.2016
 === LoginScreen
@@ -202,8 +202,7 @@ Bevor der Benutzer sich anmelden / registrieren kann, müssen alles Felder ausge
 
 == 21.10.2016
 === Repository zu gross
-Login fertig, mit Nachrichten etc. Bilder
-für Homescreen waren ca. 100MB gross. verkleinert.
+Bilder für Homescreen waren ca. 100MB gross. verkleinert.
 Blockieren download komplette Ordner(Dbx
 kann dass auch nicht), Für Toshiki : Homescreen dynamisch button erstellen(Service anzeigen)
 
@@ -227,10 +226,10 @@ und neu befüllt wird.
 Sprintplaning, erstellung Tasks, Fragen geklärt
 
 == 01.10.2016
-=== Mutlithreading Up- / Download
+=== Multithreading Up- / Download
 
 == 02.10.2016
-=== Multihreading Login
+=== Multithreading Login
 
 
 == Fazit
@@ -250,4 +249,4 @@ Tatsächliche src grösse 20MB.
 
 Exceptionroot-klasse selber erstellen, damit dann alle Exception von dieser erben können. 
 
-
+Thread von anfang an planen damit das BL übernehmen kann

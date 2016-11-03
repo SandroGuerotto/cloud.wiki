@@ -7,7 +7,6 @@ Version 1.0, 28.10.2016
 
 [width="50%" frame="none" grid="none"]
 |====================
-| Projekt |  http://https://github.com/SandroGuerotto/cloud[PrettySecureCloud]
 | Entwickler | Sandro Guerotto
 | Scrumteam |  GUI / Business Logik
 | Scrumtool | https://www.targetprocess.com/[Target Process]

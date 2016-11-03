@@ -202,35 +202,48 @@ Bevor der Benutzer sich anmelden / registrieren kann, müssen alles Felder ausge
 
 == 21.10.2016
 === Repository zu gross
-Bilder für Homescreen waren ca. 100MB gross. verkleinert.
-Blockieren download komplette Ordner(Dbx
-kann dass auch nicht), Für Toshiki : Homescreen dynamisch button erstellen(Service anzeigen)
+Beim Pullen des Projekts war die lange Downloadzeit und die vielen Dateien ein auffäliges Merkmal. Das Repository war über 200MB gross. Da beim HomeScreen verschiedene Bilder angezeigt werden, wurden diese Bilder in ihrer Originalgrösse hochgeladen. Ich habe diese dann manuell verkleinter. Der src Ordner ist nun um die 20MB gross.
+Doch das nächste Problem ist jetzt die History. Sie ist nun über 200MB gross und kann nicht verkleiner werden.
+[TIP]
+====
+Für das nächste Projekt werden keine Blobs ohne Überprüfung der Grösse hochgeladen. Alternativ können sie auch über ein anderes Medium übermittelt werden.
+====
+
 
 == 24.10.2016
-=== Duplizieren  von Einträge
-– neue Bilder, versucht duplizieren von
-Einträge zu verhindert(tableview)
+=== Duplizieren von Einträge
+Nach einem Upload einer Datei in die Dropbox, soll die Liste aktualisiert werden. Leider wird die Liste von der Tabelle beim Neusetzen dupliziert. Diese Problem konnte ich nicht lösen, da beim Neuerstelle die Liste gelöscht wird und danach erstellt.
 
 === Skype Meeting
-Besprechen vorgehen und allfällige
-verbesserungen auf Sprintende, Zusammenfügen des Codes
+Es gab ein kurzes Meeting um einen genaueren Zwischenstand festzulegen und Task zu priorisieren.
 
 == 25.10.2016
-=== Code clean up
-Code clean up und kommentare(Lambda,
-intellij erkennt) Zuhause: Problem Duplizieren gefunden:
-tableview.observablelist fügt selber die Daten hinzu obwohl die List gelöscht
-und neu befüllt wird.
+=== Duplizieren von Einträge
+Das Problem habe ich gefunden. Tableview.observablelist fügt selber die Daten hinzu obwohl die List gelöscht und neu befüllt wird. Ich habe jetzt ein Methode erstellt, welche das hochgeladene File selbst in die Liste hinzufügt. Somit wird nicht die Liste nicht komplett neu erstellt und es gibt keine Duplikate.
 
 === Skype Meeting
-Sprintplaning, erstellung Tasks, Fragen geklärt
+Am Morgen hatten wir das Ende des Sprint2 und machten die Retro. Zum Sprint-Planing kam es nicht, da wir keine Zeit mehr hatten. Darum erstellt jeder seine Userstory zuerst selbst um sie danach in diesem Meeting zu besprechen.
+Aufruf von Sasa: Die Userstories und Tasks müssen beschrieben und richtig zugewiesen werden.
 
 == 01.10.2016
 === Multithreading Up- / Download
+Beim Up- / Download wird das GUI gesperrt. Ich habe beschlossen, dass die beiden Funktionen in separate Threas laufen. Leider hatte ich noch nie mit Threads gearbeitet. Nach mehreren Tutorial uns Dokumentationen, entschied ich mich unsere Applikation Multithreading fähig zu machen. Dazu erstellte ich ein neuen Thread, der die Methoden aufruft. Um das GUI über den Fortschritt zu benachrichtigen, werden Methoden vom GUI aufgerufen. 
 
 == 02.10.2016
-=== Multithreading Login
+=== Multithreading verbessert
+Ich war mit meiner Lösung nicht zufrieden. Viele Objekte wurden herumgeschoben und die Aufrufe der Methoden waren nicht gut implementiert. 
+Ich entschied mich, dass die beiden Prozesse in eine eigene Klass zu packen, welche vom Controller erstellt wird aber mit dem GUI kommunizieren kann. Ich habe ein Interface definiert, das die wichtigsten Methoden beinhaltet. Diese Interface wird vom GUI implementiert, damit der Thread die Methoden aufrufen können. Der Fortschritt wird über diese Methoden angezeigt.
 
+[IMPORTANT]
+====
+Nur der GUI-Thread darf Element verändern. Werden sie von einem anderen Thread verändert, gibt es ein Fehler. Um das zu verhinder kann bei JavaFx Platform.runtLater() aufgerufen werden.
+====
+Nach dieser Umstellung, habe ich noch jeweils für den Login- und Registrierungsprozess eine Threadklasse erstellt. Dabei wird solange das GUI manuell gesperrt bis der Server ein Anwort gibt. Somit wird verhindert, dass die Applikation hängen bleibt und keine Rückmeldung mehr gibt.
+
+[TIP]
+====
+Braucht der Hauptthread zu lange um einen Prozess zu beenden, gibt das Programm kein Rückmeldung mehr. Meistens schliesst der Benutzer dann das Programm und die Fortschritt geht verloren. Prozess die eine längere Arbeitszeit haben, können/sollen in ein Thread gepackt werden.
+====
 
 == Fazit
 Projekt konnte auch in einem ausgewählten
@@ -249,4 +262,4 @@ Tatsächliche src grösse 20MB.
 
 Exceptionroot-klasse selber erstellen, damit dann alle Exception von dieser erben können. 
 
-Thread von anfang an planen damit das BL übernehmen kann
+

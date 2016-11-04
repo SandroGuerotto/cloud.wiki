@@ -139,7 +139,7 @@ if (getTimeOfDay() >= 4 && getTimeOfDay() < 12) {
 Wird das Fenster kleiner gezogen, werden die Knöpfe verschoben und es sieht unschön aus. Mit einem Listener auf die Grösse des Fensters(75%) entscheide ich, ob die Knöpfe verschwinden und ein Dropdown Knopf angezeigt werden soll.
 [source, java]
 ----
-pane_data.widthProperty().addListener((observableValue, oldSceneWidth, newSceneWidth) -> {
+pane_data.widthProperty().addListener((value, oldWidth, newWidth) -> {
     pane_flowcontroll.setVisible(false);
 });
 ----

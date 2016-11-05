@@ -270,22 +270,14 @@ public static boolean validate(String email) {
 
 
 == Fazit
-Projekt konnte auch in einem ausgewählten
-5er Team realisiert werden, da wir(die die wirklich effizient gearbeitet haben)
-immer warten mussten bzw. dann selber die Arbeit erledigten. Die
-Teammitglieder, welche nichts/sehr wenig beigetragen haben, nennen wir
-Potatoes.
-
-Bei Projektstart direkt das .gitignore
-richtig aufsetzen und keine Editordaten hochladen. 
-
-Ressourcen müssen von Anfang an in der
-richtigen Grössen hochgeladen werden, wir haben jetzt das Problem, dass des
-Repository über 200MB gross ist, da immer wieder die Bilder neu gespeichert wurden.
-Tatsächliche src Grösse 20MB.
-
-Exceptionroot-Klasse selber erstellen, damit dann alle Exception von dieser erben können. 
-
-Scrum Tool besser nutzen -> Tasks richtig erstellen und auch den Status setzen. viele haben es vergessen oder gar nicht gemacht.
+Projekt konnte auch in einem ausgewählten 5er Team realisiert werden, da wir(die die wirklich effizient gearbeitet haben) immer warten mussten bzw. dann selber die Arbeit erledigten. Die Teammitglieder, welche nichts/sehr wenig beigetragen haben, nennen wir Potatoes. Die Kommunikation funktionierte erstaunlich gut und es wurden regelmässig Skype Meetings durchgeführt. Am Anfang wurde unsere Scrumtool nur sehr spärlich genutzt, jedoch verbesserte sich diese Eigenschaft und bei Problemen oder Wüschen wurde direkt auf das Tool verwiesen um einen Task/Bug zu erstellen. Leider sah unser Burn Down Chart nicht so aus wie die Ideallinie. Grund dafür ist: Viele haben nicht richtig Tasks erstellt oder haben den Status nie aktualisiert.  
+  
+Zu Beginn der Entwicklung, soll gleich ein .gitignore erstellt werden damit es keine Probleme mehr gibt. Sonst werden wieder editorspezifische Daten hochgeladen. Zudem müssen Ressourcen von Anfang an in der richtigen Grössen hochgeladen werden, wir haben jetzt das Problem, dass des Repository über 200MB gross ist, da immer wieder die Bilder neu gespeichert wurden (tatsächliche src Grösse 20MB).  
+  
+Bei der Entwicklung sollen gleich bestimmt werden wie die Exceptions erstellt und verarbeitet werden. Es gab andauernd Änderungen, da entweder Klassen fehlten oder sie nicht richtig abgefangen werden konnten.  
+  
+Kommentare wurde nur selten oder am Schluss gemacht. Dies sollte eigentlich fortlaufend zur Entwicklung geschehen. Der Headerkommentar der Klasse muss immer auf dem neusten Stand sein, damit es klar ist, wer die Klasse erstellt hat, was sie macht und wer sie zuletzt verändert hat. Es bietet sich an eventuell die Kommentare über den Editor zu erstellen.
+  
+Es wurden viele externe Bibliotheken verwendet um diese Projekt zu realisieren. Diese Bibliotheken sind momentan alle im src Verzeichnis, damit sie jeder für sich einbinden kann. Nächstes Mal können die Bibliotheken über ein anderes Medium verteilt werden. Anderseits hat ein Mavenprojekt diese Problem nicht, da Maven die Bibliotheken direkt von den Webseiten herunterlädt.
 
 

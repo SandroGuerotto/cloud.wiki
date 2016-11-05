@@ -208,3 +208,13 @@ Insides <br>
 	-Notfallszenario einplanen für unfertige Arbeiten <br>
 	+Skypemeetings durchgeführt äusserst positiv <br>
 **"**
+
+### Reflexion
+#### Positiv
+* Der Einsatz von Sandro Guerotto bei der Übernahme des Login-GUI's war bemerkenswert. <br>
+
+#### Negativ
+* Es wurden erneut nicht alle vorgenommenen Userstorys abgeschlossen. <br>
+
+#### Verbesserungsvorschläge
+* Notfallszenarien im Vorfeld einplanen um stets fertige Software bieten zu können <br>

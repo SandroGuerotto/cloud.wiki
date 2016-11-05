@@ -17,6 +17,10 @@
 * Absprache mit Pascal Honegger
 * Reflexion <br>
 
+### Sprint 1
+* Sprint Planning
+* Review
+* Reflexion <br>
 <hr>
 
 ## Einleitung

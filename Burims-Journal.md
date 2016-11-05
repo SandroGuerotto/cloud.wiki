@@ -8,6 +8,9 @@
 * Rugby Scrum & Kennenlernen 
 * Reflexion <br>
 
+### Teambildung & Planung
+* Sprache & Device
+* Scrum-Master
 <hr>
 
 ## Einleitung

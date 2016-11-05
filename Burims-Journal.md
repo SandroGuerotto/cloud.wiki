@@ -5,7 +5,8 @@
 ### Scrum-Einführung
 * Einlesen, Informationsinput
 * Wahr/Falsch 
-* Rugby Scrum & Kennenlernen <br>
+* Rugby Scrum & Kennenlernen 
+* Reflexion <br>
 
 <hr>
 
@@ -24,11 +25,20 @@ Gegen Ende der Einführung führten wir ein näheres Kennenlernen innerhalb der 
 
 ### Reflexion
 #### Positiv
-* Ich fand die Vorgehensweise mit der Wahr/Falsch Detektion sehr gut. Somit wurden viele alte Glaubenssätze vom Projektmanagement beseitigt.<br>
+* Ich fand die Vorgehensweise mit der Wahr/Falsch Detektion sehr gut. Somit wurden viele alte Glaubenssätze vom Projektmanagement beseitigt. <br>
+
 #### Negativ
 * Das Kennenlernen am Schluss wurde von der Klasse nicht wirklich ernst genommen und somit ging das Resultat leicht nach hinten los.
-* Zu wenig Zeit gehabt um das Scrum-Script durchzulesen<br>
+* Zu wenig Zeit gehabt um das Scrum-Script durchzulesen <br>
+
 #### Verbesserungsvorschläge
 * Wir sollten uns als Klasse auch wirklich auf solche Aufgaben einlassen. <br>
 
-### Teambildung & Planung
+## Teambildung & Planung
+Nach der Einführung galt es 2 Gruppen zu bilden um die Software sowohl als Mobile-Applikation zu entwickeln als auch als Desktop-Applikation. Ich schloss mich sogleich mit Sandro Guerotto, Tim Meier und Toshiki Hennig zusammen da ich bislang gute Erfahrungen machen konnte mit deren Arbeitsmoral. Zeitgleich war die andere Gruppe schon zusammengesetzt und wir nahmen noch die 4 weiteren Teilnehmer Sasa Markovic, Olivia Pawlowitz, Floriana Gashi und Florian Becher mit ins Team.
+
+### Sprache & Device
+Nun galt es sich zu entscheiden welche Programmiersprache wir für dieses Projekt verwenden wollen. Da in unserem Team 7 von 8 Personen mehr Erfahrungen mit der Programmiersprache Java hatten, entschieden wir uns für Java als Programmiersprache unserer Applikation. Die andere Gruppe entschied sich für C#. Zeitgleich entschied sich die andere Gruppe für die Mobile-Applikation. Somit übernahmen wir die Desktop Applikation, was wir uns sowieso vorgenommen hatten.
+
+### Scrum-Master
+Die Gruppe entschied sich wie von selbst, mich als Scrum-Master zu wählen ohne dass ich groß darauf pochen musste. Gerne übernahm ich diese Rolle, da meine Stärken in der Präsentation und Führung liegen.

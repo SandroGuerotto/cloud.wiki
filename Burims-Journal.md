@@ -10,7 +10,11 @@
 
 ### Teambildung & Planung
 * Sprache & Device
-* Scrum-Master
+* Scrum-Master 
+* Grobplanung
+* Absprache mit Pascal Honegger
+* Reflexion <br>
+
 <hr>
 
 ## Einleitung

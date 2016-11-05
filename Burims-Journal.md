@@ -21,6 +21,11 @@
 * Sprint Planning
 * Review
 * Reflexion <br>
+
+### Sprint 2
+* Sprint Planning 
+* Review
+* Reflexion <br>
 <hr>
 
 ## Einleitung
@@ -144,4 +149,62 @@ Das Verbinden steht im Vordergrund-> Login fertig machen, Daten anzeigen etc.! *
 * Die zu erreichende Userstorys wurden nicht alle abgeschlossen.<br>
 
 #### Verbesserungsvorschläge
-* Zwischendurch den Stand kontrollieren um sicherzugehen, dass alle Ihre Aufgaben fertigstellen können.
+* Zwischendurch den Stand kontrollieren um sicherzugehen, dass alle Ihre Aufgaben fertigstellen können. <br>
+
+## Sprint 2
+### Sprint Planning 2
+Nun planten wir alle zu implementierenden Funktionen und wiesen diese den Mitgliedern zu. Zusätzlich nutzten wir das planning Poker um die Aufgaben zu bewerten und priorisieren.
+
+### Sprint 2
+Der zweite Sprint erfolgte hauptsächlich während den Schulferien. Wir scheuten uns jedoch nicht davor, ein bis zwei Skypemeetings die Woche zu halten um die Entwicklung voranzutreiben. Ich konnte meine Klassen fertig implementieren und testen. Zusätzlich übergab ich Sandro Guerotto die Methoden für das Login inklusive Registration.
+
+### Review
+Nach den Schulferien führten wir ein Meeting gemeinsam mit unserem Product Owner. Hierbei wurden viele Probleme ersichtlich und man merkte, wer seine Beiträge zum Projekte leistete und wer nicht. Der Product Owner brachte ebenfalls ein Feedback ein.
+
+#### Protokoll
+**"** <br>
+Insides <br>
+-Sasa Markovic: <br>
+	-Habe Aufgabe unterschätzt <br>
+	-Hardwarestabilität muss besser werden <br>
+	+Kommunikation war gut <br>
+
+-Tim Meier <br>
+	-Vor Implementation nochmals abklären mit Verwantwortlichen <br>
+		
+
+-Toshiki Hennig <br>
+	+Kommunikation war besser als erwartet <br>
+	+Aufgaben schneller erledigt als geschätzt <br>
+	-Mehr Konflikte entstanden als erwartet <br>
+
+-Florian Becher <br>
+	-Muss schauen dass Software besser läuft <br>
+	-Zuerst "PULLEN" bevor implementation <br>
+
+-Sandro Guerotto <br>
+	-Weniger "Testfällcode" schreiben & auskommentieren <br>
+	-Toter Code oder nur Temporär achten <br>
+	-Besser informieren wenn Klasse des anderen bearbeitet wird <br>
+	
+-Burim Cakolli <br>
+	-Deadlines einhalten <br>
+	-Skypemeeting besuchen / früh abmelden <br>
+	+Skypemeeting waren FUN <br>
+	+Kommentare wurden einigermassen vollzogen <br>
+ 
+-Olivia Pawlowitz <br>
+	-Mehr Interagieren <br>
+	-Früher Login abgeben <br>
+	-Skypemeeting mehr besuchen <br>
+
+-Floriana Gashi <br>
+	-Kommunikation untereinander besser (redundante Arbeit) <br>
+
+-André Frey <br>
+	+Verbesserung in der Arbeit (Produkt-Output) <br>
+	-Definition of Done anpassen und einhalten <br>
+	-Einzelheiten abklären  <br>
+	-Notfallszenario einplanen für unfertige Arbeiten <br>
+	+Skypemeetings durchgeführt äusserst positiv <br>
+**"**

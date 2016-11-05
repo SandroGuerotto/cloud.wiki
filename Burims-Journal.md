@@ -24,9 +24,11 @@ Gegen Ende der Einführung führten wir ein näheres Kennenlernen innerhalb der 
 
 ### Reflexion
 #### Positiv
-* Ich fand die Vorgehensweise mit der Wahr/Falsch Detektion sehr gut. Somit wurden viele alte Glaubenssätze vom Projektmanagement beseitigt.
+* Ich fand die Vorgehensweise mit der Wahr/Falsch Detektion sehr gut. Somit wurden viele alte Glaubenssätze vom Projektmanagement beseitigt.<br>
 #### Negativ
 * Das Kennenlernen am Schluss wurde von der Klasse nicht wirklich ernst genommen und somit ging das Resultat leicht nach hinten los.
-* Zu wenig Zeit gehabt um das Scrum-Script durchzulesen
+* Zu wenig Zeit gehabt um das Scrum-Script durchzulesen<br>
 #### Verbesserungsvorschläge
-* Wir sollten uns als Klasse auch wirklich auf solche Aufgaben einlassen. 
+* Wir sollten uns als Klasse auch wirklich auf solche Aufgaben einlassen. <br>
+
+### Teambildung & Planung

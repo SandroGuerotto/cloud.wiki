@@ -45,3 +45,82 @@ Nun galt es sich zu entscheiden welche Programmiersprache wir für dieses Projek
 
 ### Scrum-Master
 Die Gruppe entschied sich wie von selbst, mich als Scrum-Master zu wählen ohne dass ich groß darauf pochen musste. Gerne übernahm ich diese Rolle, da meine Stärken in der Präsentation und Führung liegen.
+
+### Grobplanung
+Intern besprachen wir die Userstorys und erfassten diese in unserem Projektmanagement-Tool namens Targetprocess. Anhand von den Userstorys merkten wir schnell dass wir 3 Untergruppen brauchten. Somit teilten wir uns nach Datenlayer, Businesslayer und GUI-Layer auf. Ich übernahm die Verantwortung um Datenlayer. Bei Fragen die auftauchten ergriff ich als Scrum-Master die Initiative und nutzte die Leinwand als Equipment um aufzuzeigen wie der Datenverkehr aussehen solle. Zusätzlich definierten wir die Schnittstellen innerhalb der Applikation selbst bzw. innerhalb der 3 Untergruppen.
+
+### Absprache mit Pascal Honegger
+Um die Dateien sowohl auf dem Desktop nutzen zu können als auch auf dem Smartphone, besprach ich gemeinsam mit Herrn Frey und Pascal Honegger die gemeinsamen Schnittstellen. Pascal Honegger wurde nämlich zum Scrum-Master des anderen Teams gewählt. Wir gewährleisteten uns gegenseitig Zugriff in die Projekte und Managementsysteme des jeweils anderen Teams um die Kommunikation und Übersicht zwischen den beiden Gruppen zu stärken.
+
+### Reflexion 
+#### Positiv
+* Ich war positiv davon überrascht wie gut die Kommunikation innerhalb der Gruppe funktionierte. Man konnte leicht seine Ideen einbringen und die wurden auch schnell akzeptiert, wobei schwer zu erreichende Punkte nicht ausgelassen wurden. <br>
+
+#### Negativ
+* Das Team war für meinen Geschmack zu gross. Es war schwierig die Aufgaben so aufzuteilen, dass jeder was zu tun hatte. Jedoch zielt Scrum auf Selbstorganisation und somit war es nicht meine Aufgabe, jedem zu erklären was und wie er oder sie es zu tun hatten. <br>
+
+#### Verbesserungsvorschläge
+* Ich hätte als Scrum-Master auf die Wichtigkeit der Selbstorganisation hinweisen sollen. Nächstes mal werde ich mir explizit Zeit für dies nehmen. <br>
+
+## Sprint 1
+### Sprint Planning 1
+Das Sprint Planning 1 bestand darin die Planung selbst zu planen. Das mag sich komisch anhören, ist und war jedoch sehr Sinnvoll. Man beachte, dass wir lediglich 4 Lektionen Zeit pro Woche hatten, gemeinsame Dinge zu besprechen, planen und zu realisieren. Davon gingen immer einpaar Lektionen für allgemeine Informationen drauf und sonstigen Einrichtungen. Somit war es wichtig, Grundlegende Dinge wie die allgemeine Applikationsstruktur im ersten Sprint zu planen. 
+
+### Sprint 1
+Das Sprint 1 dauerte lediglich 2 Wochen und wir konnten innerhalb dieser Zeit alle Einrichtungen mit GutHub, CodeConvensions, Aufgabenaufteilungen und die allgemeine Planung der Applikation realisieren welche wir uns vorgenommen hatten. Nun hatte jedes Mitglied eine klare Vorstellung wie das Endergebnis aussehen konnte.
+
+### Review
+Im Review konnten wir gemeinsam mit dem Product-Owner auf unsere Ergebnisse schauen und diese kritisch hinterfragen und eventuelle Verbesserungsvorschläge eingeben. 
+
+#### Protokoll Sprint 1
+**"**
+Burim
+Datenbank Anbindung hat funktioniert, Verbindung aufgebaut, Login Daten incl Zugangsinformationen zentral abspeichern
+Klasse geschrieben, getestet, Login entwickeln und registrieren
+Entwurfsplanung zusammen entwickelt, gut gelaufen
+Datenhaltung
+
+Tim
+API gefunden, welche verschlüsselt, Files wurden ent-und verschlüsselt
+Methode welche Keys generiert --> hier gibt es noch Probleme
+
+Florian Becher
+API von Dopbox auseinandergesetzt // up-downloads hat aber noch nicht ganz funktioniert
+auf den nächsten Sprint sollte dies funktionieren
+Businesslogik Codeconventions zuständig
+
+Floriana Gashi
+API download versucht zu machen hat eigentlich funktioniert, von Dropbox wurde etwas heruntergeladen wurde in Workspace angezeigt
+Pfad sollt noch in einer externen Datei gespeichert werden
+
+Olivia
+Login Fenster erstellt ohne Funktionen
+Registration Fenster wird noch erstellt, später dann die Funktionen und die Bindung mit der Businesslogik
+
+Sandro
+Interface etc wurde fertig gemacht --> sollte noch von Businesslogik implementiert werden
+Farben müssen noch angepasst und definiert werden
+Code Convention ist fertig
+Screen wird funktionieren, nächstes Mal noch einbinden der Controller und dann verbinden miteinander
+
+Sasa
+Dropbox Daten von Sandro werden von Sasa übergeben, upload von Floriana und Floriana müssen noch implementiert werden. Sonst fertig
+Bis jetzt wird der Tokken die ganze Zeit kopiert vom User..Frage soll hier auch ein Tomcat server benutzt werden?
+Mit Sandor, Tim und Toshiki zusammenfügen --> wird noch gemacht //Interface wird benötigt 
+
+Toshiki
+HomeScreen--> Alle GUI Elemente sind implementiert und die Zeit wird auch angezeigt.
+Im Controller werden noch Dinge angepasst. 
+Login von Sasa wird noch benötigt. 
+Wird noch ausgelagert.
+Pro laufende Applikation gibt es ein geloggten User
+
+Haben wir unser Sprint Ziel erreicht?
+
+Wir haben unsere Tasks nicht mit Target Process nach dem aktuellen Datum gesetzt. Haben erst zu späterem Zeitpunkt unsere Tasks auf "Done" gesetzt.
+Haben unsere Tasks nicht in einen Sprint gesetzt. Haben eigentlich schon früher gestartet, deswegen diee Grafik !
+
+Sprint 2 wird es besser gemacht.
+Definition of Done MUSS gemacht werden.
+Testplan muss erstellt werden // Bis jetzt hat Burim eine JUnit Testklasse gemacht --> Whitebox testing
+Das Verbinden steht im Vordergrund-> Login fertig machen, Daten anzeigen etc.! **"**

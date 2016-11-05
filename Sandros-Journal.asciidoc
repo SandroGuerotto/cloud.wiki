@@ -232,11 +232,11 @@ Das Problem habe ich gefunden. Tableview.observablelist fügt selber die Daten h
 Am Morgen hatten wir das Ende des Sprint2 und machten die Retro. Zum Sprint-Planing kam es nicht, da wir keine Zeit mehr hatten. Darum erstellt jeder seine Userstory zuerst selbst um sie danach in diesem Meeting zu besprechen.
 Aufruf von Sasa: Die User Stories und Tasks müssen beschrieben und richtig zugewiesen werden.
 
-== 01.10.2016
+== 01.11.2016
 === Multithreading Up- / Download
 Beim Up- / Download wird das GUI gesperrt. Ich habe beschlossen, dass die beiden Funktionen in separate Threads laufen. Leider hatte ich noch nie mit Threads gearbeitet. Nach mehreren Tutorial uns Dokumentationen, entschied ich mich unsere Applikation Multithreading fähig zu machen. Dazu erstellte ich einen neuen Thread, der die Methoden aufruft. Um das GUI über den Fortschritt zu benachrichtigen, werden Methoden vom GUI aufgerufen. 
 
-== 02.10.2016
+== 02.11.2016
 === Multithreading verbessert
 Ich war mit meiner Lösung nicht zufrieden. Viele Objekte wurden herumgeschoben und die Aufrufe der Methoden waren nicht gut implementiert. 
 Ich entschied mich, dass die beiden Prozesse in eine eigene Klasse zu packen, welche vom Controller erstellt wird aber mit dem GUI kommunizieren kann. Ich habe ein Interface definiert, das die wichtigsten Methoden beinhaltet. Dieses Interface wird vom GUI implementiert, damit der Thread die Methoden aufrufen können. Der Fortschritt wird über diese Methoden angezeigt.
@@ -248,9 +248,26 @@ Nach dieser Umstellung, habe ich noch jeweils für den Login- und Registrierungs
 ___Braucht der Hauptthread zu lange um einen Prozess zu beenden, gibt das Programm keine Rückmeldung mehr. Meistens schliesst der Benutzer dann das Programm und der Fortschritt geht verloren. Prozess die eine längere Arbeitszeit haben, können/sollen in ein Thread gepackt werden.___
 
 
-== 03.10.2016
+== 03.11.2016
 === Datei ins Downloadverzeichnis
 Die letzen Änderungen von mir ergaben mehrere Fehler. Ich habe sie so schnell wie möglich behoben, da sonst das Team nicht weiter arbeiteten kann. Zu dieser Zeit, wurde die Dateien in das src Verzeichnis heruntergeladen. Beim Endprodukt, gibt es kein src Verzeichnis, also habe ich die Methoden so umgeschrieben, dass die Dateien in das Downloadverzeichnis heruntergeladen und entschlüsselt werden. Allgemein habe ich die Klassen aufgeräumt, damit wieder mehr Klarheit gibt. Ich wurde noch darauf hingewiesen, dass einige Fehlermeldungen nicht korrekt angezeigt werden, bzw. ich konnte sie nicht richtig abfangen. Mit kurzer Rücksprache mit dem Team werden die meist verwendeten Exceptions von einer eingene "Rootexcption" erben. somit muss nur noch die Rootexception abgefangen werden und nicht mehr alle einzeln.
+
+== 04.11.2016
+=== Delete / Refresh
+Es gab noch keine Möglichkeit vorher die Liste neu zuladen oder Einträge von der Dropbox zu löschen. Beim Refresh wird von Dropbox eine neue Liste geholt und diese angezeigt. Bei einer Aktion war dieser Prozess bereits vorhanden. Um Daten zu löschen, muss nur eine einzige Methode aufgerufen werden. 
+[source, java]
+----
+client.delete(filepath);
+----
+Zusätzlich wird die Email beim Registrieren überprüft. Dafür habe ich eine statische Methode erstellt, welche ein vordefiniertes Pattern verwendet um die Email auf Korrektheit zu überprüfen.
+[source, java]
+----
+public static boolean validate(String email) {
+    Matcher matcher = VALID_EMAIL_ADDRESS_REGEX.matcher(email);
+    return matcher.find();
+}
+----
+
 
 == Fazit
 Projekt konnte auch in einem ausgewählten

@@ -2,6 +2,8 @@
 <hr>
 ## Inhaltsverzeichnis
 ### Einleitung
+* Dokumentbeschreibung <br>
+
 ### Scrum-Einführung
 * Einlesen, Informationsinput
 * Wahr/Falsch 
@@ -128,3 +130,14 @@ Sprint 2 wird es besser gemacht.
 Definition of Done MUSS gemacht werden.
 Testplan muss erstellt werden // Bis jetzt hat Burim eine JUnit Testklasse gemacht --> Whitebox testing
 Das Verbinden steht im Vordergrund-> Login fertig machen, Daten anzeigen etc.! **"**
+
+### Reflexion
+#### Positiv
+* Ich konnte mit Pacal Honegger sehr gut zusammenarbeiten was dazu führte, dass die Datenbank inklusive Datenbankservice schon relativ früh fertig waren.  
+* Mit Sandro Guerotto, Tim Meier und Sasa Markovic konnten wir gemeinsam die Applikationsstruktur gemeinsam fertig entwerfen. <br>
+
+#### Negativ 
+* Die zu erreichende Userstorys wurden nicht alle abgeschlossen.<br>
+
+#### Verbesserungsvorschläge
+* Zwischendurch den Stand kontrollieren um sicherzugehen, dass alle Ihre Aufgaben fertigstellen können.

@@ -218,3 +218,26 @@ Insides <br>
 
 #### Verbesserungsvorschläge
 * Notfallszenarien im Vorfeld einplanen um stets fertige Software bieten zu können <br>
+
+## Sprint 3
+### Sprint Planning
+Das dritte Sprint planning und somit das letzte wurde relativ kurz gehalten. Denn wir wussten alle, welche Punkte noch zu erledigen sind. Somit haben wir dies gleich ins Targetprocess eingetragen und mit der Realisierung begonnen. 
+
+### Sprint
+Der Sprint war sehr zufriedenstellend. Die Leute die wirklich Beiträge leisten kommunizierten nun die Aufgaben prima miteinander und wir gerieten in eine sehr positive Art von Workflow. Wir konnten die Applikation soweit fertigstellen dass alle Userstorys welche wir definiert hatten fertiggestellt wurden. (Bis auf ein bis zwei Workarounds)
+
+### Review
+Steht noch bevor...
+
+### Reflexion
+#### Positiv
+* Die Gruppendynamik war wirklich spürbar und das Ergebnis wirklich zufriedenstellend und nutzbar <br>
+
+#### Negativ
+* Die Aufgaben-Aufteilung war immer noch sehr ungerecht <br>
+
+#### Verbesserungsvorschläge
+* Bugs sollten bei der Erkennung sofort ins Targetprocess eingetragen werden <br>
+
+## Fazit
+Das Modul 426 war im groß und ganzen ein sehr lehrreiches Modul. Geschweige von dem fachlichen Wissen welches ich mir aneignen konnte, konnte ich mir zusätzlich sehr viel allgemeines Wissen für Projekt-Gestaltung aneignen. Ich lernte, wie wichtig es ist sich nur gute Mitglieder ins Team zu holen. Leute die wenige Beiträge leisten nennen wir bei uns Potatoes. 

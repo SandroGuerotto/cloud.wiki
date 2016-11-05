@@ -26,6 +26,14 @@
 * Sprint Planning 
 * Review
 * Reflexion <br>
+
+### Sprint 3
+* Sprint Planning 
+* Review
+* Reflexion <br>
+
+### Fazit
+* Allgemeines Fazit
 <hr>
 
 ## Einleitung

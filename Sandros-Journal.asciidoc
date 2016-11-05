@@ -1,9 +1,10 @@
 Sandros Lernjournal
 ==================
 Sandro Guerotto
-Version 1.0, 28.10.2016
+Version 2.0, 28.10.2016
 
 == Info
+Dieses Dokument beschreibt die wichtigsten Komponenten vom Lernprozess von Sandro Guerotto während des Moduls 426 an der Technischen Berufsschule Zürich. In diesem Modul wurde mit dem Vorgehensmodell Scrum entwickelt. (Agile Softwareentwicklung)
 
 [width="50%" frame="none" grid="none"]
 |====================
@@ -15,11 +16,21 @@ Version 1.0, 28.10.2016
 | Java GUI | JavaFX8, JFoenix 
 |====================
 
+== 23.08.2016
+=== Modulstart
+Zum Start des Moduls wurde uns das Prinzip von Scrum näher erläutert. Zusätzlich erhielten wir ein Dokument, indem das Vorgehensmodell äußerst ausführlich beschrieben wurde. Dieses Dokument galt es durchzulesen um danach gemeinsam in der Klasse Fragen zu klären. Persönlich fand ich das Dokument schwierig zu verstehen, da es sehr viel Neues gab, auch teils kompliziert erklärt wurde und ich hatte zu wenig Zeit. Mit dem danach folgenden Wahr/Falsch-Quiz konnte ich Scrum besser verstehen. Ich habe gemerkt, dass ich in meiner Firma auch Elemente von Scrum nutze und konnte somit auch mein Wissen weitergeben. Später gab es ein Kennenlernen in der Klasse. Es wurden bestimmte Fragethemen von André Frey vorgegeben und wir mussten diese dann untereinander mit einer persönlichen Antwort beantworten. Zum Schluss gab es ein sogenanntes Scrambling, welches im Rugby üblich ist. Dieses "Gedränge" und das Kennenlernen kann nächstes Mal weggelassen werden, da es nicht ernst genommen wird und somit ergibt sich kein gutes Resultat.
+
+== 30.08.2016
+=== Teambildung
+Die Klasse wurde in 2 Gruppen an 7-8 Entwickler aufgeteilt. Direkt war klar, welche Gruppe die Smartphone App(in C#) entwickelt und wer die Desktop App(in Java). Ich schloss mich sogleich mit Burim Cakolli, Tim Meier und Toshiki Hennig zusammen, da ich bislang sehr gute Erfahrungen machen konnte mit deren Arbeitsmoral. Da wir drei bis vier weitere Entwickler brauchten, nahmen wir noch Sasa Markovic, Olivia Pawlowitz, Floriana Gashi und Florian Becher in unser Team auf. Burim Cakolli übernahm die Rolle als Scrummaster. Ich war sehr zuversichtlich, dass Burim diese Rolle sehr gut umsetzen kann.
+
+==== Planung
+Zuerst mussten wir uns ein Scrumtool besorgen. TargetProcess erfüllte unsere Ansprüche und wir begannen mit der Erstellung der ersten User Stories und Tasks. Das Entwicklerteam teilten wir in drei Kategorien auf: GUI, Business Logik und Model / Database Logik. Ich entschied mit das GUI zu übernehmen, welches die Daten von den Cloudservices anzeigt. Bereits in den vorherigen Projekten habe ich reichlich Erfahrungen im Bereich JavaFX8 angesammelt. Die Planungsphase verlief sehr gut. Dabei wurde untereinander die Stärken, Schwächen, allfällige Probleme besprochen und bei Frage an der Wandtafel aufgezeigt und geklärt.
 
 == 06.09.2016
-=== Init Commit
-Ich habe zu Bedinn des Projekts das Repository erstellt und alle Teammitglieder eingeladen.
-Das Erstellen selbst war nicht schwierig. Doch bis die meisten Mitglieder hatten beim Clone schon Probleme gehabt. Mit IntelliJ geht das sehr einfach, das der Editor schon eine VCS eingebunden hat(Eclipse Neon auch). Zur Sicherheit benutze ich noch Git Tortoise. Ein Programm welches mit einem GUI die GitHubfunktionen verarbeitet.
+=== Initialize Commit
+Ich habe zu Beginn des Projekts das Repository erstellt und alle Teammitglieder eingeladen.
+Das Erstellen selbst war nicht schwierig. Doch bis die meisten Mitglieder hatten beim Clone schon Probleme gehabt. Mit IntelliJ geht das sehr einfach, das der Editor schon eine VCS eingebunden hat(Eclipse Neon auch). Zur Sicherheit benutze ich noch Git Tortoise. Ein Programm welches mit einem GUI die GitHub-Funktionen verarbeitet.
 
 Als Editor nutze ich IntelliJ, da es sehr gute Funktionen bietet und dazu eine eingebaute VCS(Version Control System).
 
@@ -27,13 +38,13 @@ Als Editor nutze ich IntelliJ, da es sehr gute Funktionen bietet und dazu eine e
 ===  FXML erstellt und Eventhandler
 Zu Beginn erstellte ich die ersten Packages und Klassen um eine grobe Datenstruktur zu haben.
 Im späteren Verlauf des Projekts wurde die Struktur genauer definiert. 
-Für das GUI habe ich 3 Files eingeplant(Login, Home, Data) und jeweil die dazugehörigen Eventhandler.
+Für das GUI habe ich 3 Files eingeplant(Login, Home, Data) und jeweils die dazugehörigen Eventhandler.
 
 
 == 23.09.2016
 === DataScreen entworfen
 Da ich das erste Mal mit einer Tableview arbeite, informierte ich mich erstmal wie die Daten übergeben werden und was mir Methoden zur Verfügung gestellt werden.
-Für die Spalten muss ein Klasse ertellt werden, welche die Daten welche angezeigt werden haltet. Diese werden mit Properties gesichert.
+Für die Spalten muss ein Klasse erstellt werden, welche die Daten welche angezeigt werden haltet. Diese werden mit Properties gesichert.
 [source, java]
 ----
 public class Data {
@@ -59,7 +70,7 @@ public class Data {
 ----
 
 Im Handler müssen die Spalten mittels einer CellValueFactory an die einzelnen Variablen gebunden werden.
-[source,]
+[source, java]
 ----
 @FXML
 private TableColumn<Data, String> col_name;
@@ -68,7 +79,7 @@ col_name.setCellValueFactory(new PropertyValueFactory<Data, String>("data_name")
 
 Danach muss nur noch eine Liste geladen werden, welche mit unseren Datenklasse(hier Data) gefüllt ist. Zum Testen habe ich im Handler Dummydaten erstellt, um zu sehen, wie sich die Tabelle verhält.
 
-Damit jede einzelne Zeile ein Download-Icon hat und auch heruntergeladen werden, musste eine eigene Zelle(ButtonCell) für die Zeilen erstellt werden. Diese eigene Zelle beinhaltet einen Knopf, der den Download einer Datei startet.
+Damit jede einzelne Zeile ein Download-Icon hat und die Datei auch heruntergeladen werden kann, musste eine eigene Zelle(ButtonCell) für die Zeilen erstellt werden. Diese eigene Zelle beinhaltet einen Knopf, der den Download einer Datei startet.
 
 Zum Schluss habe ich die https://icomoon.io/app/#/select[Icons] hochgeladen, welche gebraucht werden.
 
@@ -77,15 +88,15 @@ Zum Schluss habe ich die https://icomoon.io/app/#/select[Icons] hochgeladen, wel
 Da es momentan nur GUI-Starter und GUI gibt, hat es noch keinen richtigen App Starter oder  Starter für die jeweiligen GUIs. Ich habe nun für die drei GUIs drei unterschiedliche Starter erstellt. Da Toshiki und ich die gleiche Starterdatei genutzt haben, gab es immer wieder Konflikte mit der Version.
 In den Starter habe ich dann auch gleich die Eigenschaften festgelegt. 
 
-Im DataScreen werden nun auch die Funktionen angezeigt, welche wir unterstützen möchten. Sie werden auch dynamisch angezeigt(J nachdem ob eine Datei ausgewählt wurde).
+Im DataScreen werden nun auch die Funktionen angezeigt, welche wir unterstützen möchten. Sie werden auch dynamisch angezeigt(Je nachdem ob eine Datei ausgewählt wurde).
 
 == 27.09.2016
 === Drag'n'Drop
-Damit das Progamm einen LoginScreen hat, habe ich provisorisch ein GUI erstellt mit einem Knopf.
+Damit das Programm einen Login Screen hat, habe ich provisorisch ein GUI erstellt mit einem Knopf.
 Sonst wurde der Screen gar nie aufgerufen und somit stimmte der Verlauf auch nicht mehr.
 Eine simple Verbindung zwischen den drei GUIs ist nun vorhanden.
 
-Ich habe mir vorgenommen, dass auch Dateien via Drap'n'Drop hochgeladen werden können. Diese Funktion erwies sich als recht einfach. Grundsätzlich müssen nur auf die Stage zwei Listener hören und das File weitergeben an den Controller.
+Ich habe mir vorgenommen, dass auch Dateien via Drag’n’Drop hochgeladen werden können. Diese Funktion erwies sich als recht einfach. Grundsätzlich müssen nur auf die Stage zwei Listener hören und das File weitergeben an den Controller.
 
 Zuerst muss erfasst werden ob etwas in das Fenster gezogen(Drag) wird.
 [source, java]
@@ -117,18 +128,16 @@ scene.setOnDragDropped(event -> {
 
 == 02.10.2016 
 === Nachrichten erstellt
-Im letzen Modul hat mein Team mit Errorcodes gearbeitet, welche zurückgegeben werden, wenn etwas schiefgelaufen ist. Diese wurde dann auf dem Bildschirm angezeigt.
-Jedoch haben wir beschlossen dieses Mal mit Exceptions zu arbeiten. Der Vorteil dabei ist, es muss nur ein Mal die Nachricht bestimmt werden(in der eigenen Exception) und die Exception kann über mehrer Methoden geworfen werden. Diese System funktionierte am Anfang sehr gut. 
+Im letzten Modul hat mein Team mit Error Codes gearbeitet, welche zurückgegeben werden, wenn etwas schiefgelaufen ist. Diese wurde dann auf dem Bildschirm angezeigt.
+Jedoch haben wir beschlossen dieses Mal mit Exceptions zu arbeiten. Der Vorteil dabei ist, es muss nur einmal die Nachricht bestimmt werden(in der eigenen Exception) und die Exception kann über mehrere Methoden geworfen werden. Dieses System funktionierte am Anfang sehr gut. 
 http://https://github.com/SandroGuerotto/cloud/wiki/06-Exception-Handling[Exception Handling]
 
 Für die Farben der jeweiligen Error/Success/Warning/Info Nachricht nahm ich die vom letzten Mal. Sie sind unauffällig und passen zu unserem Design.
 
 == 03.10.2016
-=== Responsive und HomeScreen Improvement
-Beim HomeScreen wird die aktuelle Zeit angezeigt. Dazu soll ein Gruss nach Tageszeit realisiert werden(09:20 Guten Morgen). Mit einer separaten Klasse, wird das Lable aktualisiert. 
-Die Aktualisierung erfolgt alle zwei Sekunden. Dabei wird die neue Zeit geholt und entschieden welcher Gruss gesetzt werden muss.
-
-Das statische Objekt Calendar hält die aktuellen Daten(Datum, Zeit). Diese müssen dann nur noch in Stunden formatiert, werden damit entschieden werden kann, ob es Morgen oder Abend ist.
+=== Responsive und Home Screen Improvement
+Beim Home Screen wird die aktuelle Zeit angezeigt. Dazu soll ein Gruss nach Tageszeit realisiert werden(09:20 Guten Morgen). Mit einer separaten Klasse, wird das Label aktualisiert. 
+Die Aktualisierung erfolgt alle zwei Sekunden. Dabei wird die neue Zeit geholt und entschieden welcher Gruss gesetzt werden muss. Das statische Objekt Calendar hält die aktuellen Daten(Datum, Zeit). Diese müssen dann nur noch in Stunden formatiert, werden damit entschieden werden kann, ob es Morgen oder Abend ist.
 [source, java]
 ----
 if (getTimeOfDay() >= 4 && getTimeOfDay() < 12) {
@@ -147,16 +156,16 @@ pane_data.widthProperty().addListener((value, oldWidth, newWidth) -> {
 
 == 04.10.2016
 === Starter überarbeitet
-Momentan erstellt der Starter vom Login den Controller. Um die Logik zum Aufrufen der GUIs zu zentralisieren, wird der Controller zuerst erstellt und erst danach das Login. Somit entscheidet der Controller zentral wann welche Oberfläche angezeigt werden muss. Die primaryStage wird einmal erstellt und wird dann von den anderen drei GUI genutzt. Das Wechseln zwischen den einzelnen Oberflächen geschieht nun auch flüssiger. Vorher wurde das Fenster komplett geschlossen und neu erstellt.
-[IMPORTANT]
-====
-Wichtig dabei ist: das es nur eine Klasse gibt die von Application erbt.
-====
+Momentan erstellt der Starter vom Login den Controller. Um die Logik zum Aufrufen der GUIs zu zentralisieren, wird der Controller zuerst erstellt und erst danach das Login. Somit entscheidet der Controller zentral wann welche Oberfläche angezeigt werden muss. Die Primary Stage wird einmal erstellt und wird dann von den anderen drei GUI genutzt. Das Wechseln zwischen den einzelnen Oberflächen geschieht nun auch flüssiger. Vorher wurde das Fenster komplett geschlossen und neu erstellt.
 
-Bei kopieren/klonen des Repository gab es immer wieder Probleme. Grund war, dass die Editor spezifischen Dateien mit hochgeladen wurde und bei viele zu Problemen führt. Obwohl im .gitignore diese Dateien extra nicht berücksichtigt, wurden sich hochgeladen. Ich habe gemerkt, dass ich jetzt bei jedem Push meine eigenen Dateien rausnehme.
+
+___Wichtig dabei ist: das es nur eine Klasse gibt die von Application erbt.___
+
+
+Bei kopieren/klonen des Repository gab es immer wieder Probleme. Grund war, dass die editorspezifischen Dateien mit hochgeladen wurden und zu Problemen führten. Obwohl im .gitignore diese Dateien extra nicht berücksichtigt, wurden sich hochgeladen. Ich habe gemerkt, dass ich jetzt bei jedem Push meine eigenen Dateien rausnehme.
 
 === Skype Meeting
-Heute war auch unser erstes Skype Meeting. Der Productowner war dabei auch anwesend und hat bei unsere Demo zugeschaut. Vor dem Meeting(Developer only) wurden noch Fehler besprochen bzw. behoben.
+Heute war auch unser erstes Skype Meeting. Der Product Owner war dabei auch anwesend und hat bei unsere Demo zugeschaut. Vor dem Meeting(Developer only) wurden noch Fehler besprochen bzw. behoben.
 Im Meeting wurde auch erstmals die Verschlüsselungsmethode angesprochen. Eine asynchrone Verschlüsselung wird genutzt.
 
 
@@ -172,24 +181,24 @@ public void kill(){
     System.exit(0);
 }
 ----
-Damit die Nachrichten noch ein bisschen aussagekräftiger wirken, weden sie nun auch mit einem kleinen Icon angezeigt.
+Damit die Nachrichten noch ein bisschen aussagekräftiger wirken, werden sie nun auch mit einem kleinen Icon angezeigt.
 
-Die Dropboxklasse wurde bereit in eine testfähide Version gebracht. Jetzt werden die Daten von der Dropbox geladen und im der Tabelle angezeigt. Die Implementierung war sehr einfach, da die zuständige Person sehr gute Arbeit geleistet hat.
+Die Dropbox-Klasse wurde bereit in eine testfähige Version gebracht. Jetzt werden die Daten von der Dropbox geladen und im der Tabelle angezeigt. Die Implementierung war sehr einfach, da die zuständige Person sehr gute Arbeit geleistet hat.
 
 == 07.10.2016
 === Responsive Tabelle
-Im ersten Teil habe ich bereits die Knöpfe durch ein Dropdown ersetzt. Nun habe ich eine Methode gefunden, wie ich die Spaltenbreite in Prozent angeben kann. Dazu dient ein eigenen GUI Element, welches die Grösse selbstständig anpasst. Nachteil dabei ist, dass der Scenebuilder diese Element nicht mehr erkennt.
+Im ersten Teil habe ich bereits die Knöpfe durch ein Dropdown ersetzt. Nun habe ich eine Methode gefunden, wie ich die Spaltenbreite in Prozent angeben kann. Dazu dient ein eigenes GUI-Element, welches die Grösse selbstständig anpasst. Nachteil dabei ist, dass der Scenebuilder dieses Element nicht mehr erkennt.
 
 Die zuständige Person für die Downloadfunktion hat in dieser gesamten Zeit keine Arbeit gezeigt. Darum habe ich zum Testen der Downloadfunktion selber erstellt. Dies ging sehr schnell, da die Core API von Dropbox mit einem Beispiel gut dokumentiert wurde.
 
 == 09.10.2016
 === Skype Meeting
-Diese Meeting war für Developer only.
+Dieses Meeting war für Developer only.
 Im Meeting wurde der aktuelle Stand präsentiert und geplant wie es weiter geht. Allfällige Probleme wurden besprochen.
 
 == 18.10.2016
-=== LoginScreen
-Nachdem Meeting begann ich mit dem LoginScreen. Die zuständige Person hat in dieser gesamten Zeit nichts vorgezeigt und die Login- / Registrierungsmethoden müssen getestet werden. Ich habe mich im Internet informiert und habe ein schönes Material Design gefunden.
+=== Login Screen
+Nachdem Meeting begann ich mit dem Login Screen. Die zuständige Person hat in dieser gesamten Zeit nichts vorgezeigt und die Login- / Registrierungsmethoden müssen getestet werden. Ich habe mich im Internet informiert und habe ein schönes Material Design gefunden.
 Diese Bibliothek muss eingebunden werden und kann danach genutzt werden. Diese Bibliothek werde ich auch in zukünftigen Projekten nutzen.
 
 === Skype Meeting
@@ -197,53 +206,51 @@ Das Meeting fand mit drei Entwickler statt. Es wurde besprochen, dass dringend e
 
 == 19.10.2016
 === Login verbunden
-Gester habe ich das GUI entworfen um heute die Login- / Registrierungsmethoden einzubinden. Die Implementierung der Methoden war hervorragend von der zuständigen Person umgesetzt. Ich musste nur die einzelnen Methoden vom Controller aufrufen und noch die Exceptions verarbeiten.
+Gestern habe ich das GUI entworfen um heute die Login- / Registrierungsmethoden einzubinden. Die Implementierung der Methoden war hervorragend von der zuständigen Person umgesetzt. Ich musste nur die einzelnen Methoden vom Controller aufrufen und noch die Exceptions verarbeiten.
 Bevor der Benutzer sich anmelden / registrieren kann, müssen alles Felder ausgefüllt werden.
 
 == 21.10.2016
 === Repository zu gross
-Beim Pullen des Projekts war die lange Downloadzeit und die vielen Dateien ein auffäliges Merkmal. Das Repository war über 200MB gross. Da beim HomeScreen verschiedene Bilder angezeigt werden, wurden diese Bilder in ihrer Originalgrösse hochgeladen. Ich habe diese dann manuell verkleinter. Der src Ordner ist nun um die 20MB gross.
-Doch das nächste Problem ist jetzt die History. Sie ist nun über 200MB gross und kann nicht verkleiner werden.
-[TIP]
-====
-Für das nächste Projekt werden keine Blobs ohne Überprüfung der Grösse hochgeladen. Alternativ können sie auch über ein anderes Medium übermittelt werden.
-====
+Beim Pullen des Projekts war die lange Downloadzeit und die vielen Dateien ein auffälliges Merkmal. Das Repository war über 200MB gross. Da beim Home Screen verschiedene Bilder angezeigt werden, wurden diese Bilder in ihrer Originalgrösse hochgeladen. Ich habe diese dann manuell verkleinert. Der src Ordner ist nun um die 20MB gross.
+Doch das nächste Problem ist jetzt die History. Sie ist nun über 200MB gross und kann nicht verkleinert werden.
+
+___Für das nächste Projekt werden keine Blobs ohne Überprüfung der Grösse hochgeladen. Alternativ können sie auch über ein anderes Medium übermittelt werden.___
 
 
 == 24.10.2016
 === Duplizieren von Einträge
-Nach einem Upload einer Datei in die Dropbox, soll die Liste aktualisiert werden. Leider wird die Liste von der Tabelle beim Neusetzen dupliziert. Diese Problem konnte ich nicht lösen, da beim Neuerstelle die Liste gelöscht wird und danach erstellt.
+Nach einem Upload einer Datei in die Dropbox, soll die Liste aktualisiert werden. Leider wird die Liste von der Tabelle beim Neusetzen dupliziert. Dieses Problem konnte ich nicht lösen, da bei der Neuerstellung die Liste gelöscht wird und danach erstellt.
 
 === Skype Meeting
 Es gab ein kurzes Meeting um einen genaueren Zwischenstand festzulegen und Task zu priorisieren.
 
 == 25.10.2016
 === Duplizieren von Einträge
-Das Problem habe ich gefunden. Tableview.observablelist fügt selber die Daten hinzu obwohl die List gelöscht und neu befüllt wird. Ich habe jetzt ein Methode erstellt, welche das hochgeladene File selbst in die Liste hinzufügt. Somit wird nicht die Liste nicht komplett neu erstellt und es gibt keine Duplikate.
+Das Problem habe ich gefunden. Tableview.observablelist fügt selber die Daten hinzu obwohl die List gelöscht und neu befüllt wird. Ich habe jetzt eine Methode erstellt, welche das hochgeladene File selbst in die Liste hinzufügt. Somit wird nicht die Liste nicht komplett neu erstellt und es gibt keine Duplikate.
 
 === Skype Meeting
 Am Morgen hatten wir das Ende des Sprint2 und machten die Retro. Zum Sprint-Planing kam es nicht, da wir keine Zeit mehr hatten. Darum erstellt jeder seine Userstory zuerst selbst um sie danach in diesem Meeting zu besprechen.
-Aufruf von Sasa: Die Userstories und Tasks müssen beschrieben und richtig zugewiesen werden.
+Aufruf von Sasa: Die User Stories und Tasks müssen beschrieben und richtig zugewiesen werden.
 
 == 01.10.2016
 === Multithreading Up- / Download
-Beim Up- / Download wird das GUI gesperrt. Ich habe beschlossen, dass die beiden Funktionen in separate Threas laufen. Leider hatte ich noch nie mit Threads gearbeitet. Nach mehreren Tutorial uns Dokumentationen, entschied ich mich unsere Applikation Multithreading fähig zu machen. Dazu erstellte ich ein neuen Thread, der die Methoden aufruft. Um das GUI über den Fortschritt zu benachrichtigen, werden Methoden vom GUI aufgerufen. 
+Beim Up- / Download wird das GUI gesperrt. Ich habe beschlossen, dass die beiden Funktionen in separate Threads laufen. Leider hatte ich noch nie mit Threads gearbeitet. Nach mehreren Tutorial uns Dokumentationen, entschied ich mich unsere Applikation Multithreading fähig zu machen. Dazu erstellte ich einen neuen Thread, der die Methoden aufruft. Um das GUI über den Fortschritt zu benachrichtigen, werden Methoden vom GUI aufgerufen. 
 
 == 02.10.2016
 === Multithreading verbessert
 Ich war mit meiner Lösung nicht zufrieden. Viele Objekte wurden herumgeschoben und die Aufrufe der Methoden waren nicht gut implementiert. 
-Ich entschied mich, dass die beiden Prozesse in eine eigene Klass zu packen, welche vom Controller erstellt wird aber mit dem GUI kommunizieren kann. Ich habe ein Interface definiert, das die wichtigsten Methoden beinhaltet. Diese Interface wird vom GUI implementiert, damit der Thread die Methoden aufrufen können. Der Fortschritt wird über diese Methoden angezeigt.
+Ich entschied mich, dass die beiden Prozesse in eine eigene Klasse zu packen, welche vom Controller erstellt wird aber mit dem GUI kommunizieren kann. Ich habe ein Interface definiert, das die wichtigsten Methoden beinhaltet. Dieses Interface wird vom GUI implementiert, damit der Thread die Methoden aufrufen können. Der Fortschritt wird über diese Methoden angezeigt.
 
-[IMPORTANT]
-====
-Nur der GUI-Thread darf Element verändern. Werden sie von einem anderen Thread verändert, gibt es ein Fehler. Um das zu verhinder kann bei JavaFx Platform.runtLater() aufgerufen werden.
-====
-Nach dieser Umstellung, habe ich noch jeweils für den Login- und Registrierungsprozess eine Threadklasse erstellt. Dabei wird solange das GUI manuell gesperrt bis der Server ein Anwort gibt. Somit wird verhindert, dass die Applikation hängen bleibt und keine Rückmeldung mehr gibt.
+___Nur der GUI-Thread darf Element verändern. Werden sie von einem anderen Thread verändert, gibt es ein Fehler. Um das zu verhindern kann bei JavaFx Platform.runtLater() aufgerufen werden___.
 
-[TIP]
-====
-Braucht der Hauptthread zu lange um einen Prozess zu beenden, gibt das Programm kein Rückmeldung mehr. Meistens schliesst der Benutzer dann das Programm und die Fortschritt geht verloren. Prozess die eine längere Arbeitszeit haben, können/sollen in ein Thread gepackt werden.
-====
+Nach dieser Umstellung, habe ich noch jeweils für den Login- und Registrierungsprozess eine Threadklasse erstellt. Dabei wird solange das GUI manuell gesperrt bis der Server eine Antwort gibt. Somit wird verhindert, dass die Applikation hängen bleibt und keine Rückmeldung mehr gibt.
+
+___Braucht der Hauptthread zu lange um einen Prozess zu beenden, gibt das Programm keine Rückmeldung mehr. Meistens schliesst der Benutzer dann das Programm und der Fortschritt geht verloren. Prozess die eine längere Arbeitszeit haben, können/sollen in ein Thread gepackt werden.___
+
+
+== 03.10.2016
+=== Datei ins Downloadverzeichnis
+Die letzen Änderungen von mir ergaben mehrere Fehler. Ich habe sie so schnell wie möglich behoben, da sonst das Team nicht weiter arbeiteten kann. Zu dieser Zeit, wurde die Dateien in das src Verzeichnis heruntergeladen. Beim Endprodukt, gibt es kein src Verzeichnis, also habe ich die Methoden so umgeschrieben, dass die Dateien in das Downloadverzeichnis heruntergeladen und entschlüsselt werden. Allgemein habe ich die Klassen aufgeräumt, damit wieder mehr Klarheit gibt. Ich wurde noch darauf hingewiesen, dass einige Fehlermeldungen nicht korrekt angezeigt werden, bzw. ich konnte sie nicht richtig abfangen. Mit kurzer Rücksprache mit dem Team werden die meist verwendeten Exceptions von einer eingene "Rootexcption" erben. somit muss nur noch die Rootexception abgefangen werden und nicht mehr alle einzeln.
 
 == Fazit
 Projekt konnte auch in einem ausgewählten
@@ -257,9 +264,11 @@ richtig aufsetzen und keine Editordaten hochladen.
 
 Ressourcen müssen von Anfang an in der
 richtigen Grössen hochgeladen werden, wir haben jetzt das Problem, dass des
-Repo über 200MB gross ist, da immer wieder die Bilder neu gespeichert wurden.
-Tatsächliche src grösse 20MB.
+Repository über 200MB gross ist, da immer wieder die Bilder neu gespeichert wurden.
+Tatsächliche src Grösse 20MB.
 
-Exceptionroot-klasse selber erstellen, damit dann alle Exception von dieser erben können. 
+Exceptionroot-Klasse selber erstellen, damit dann alle Exception von dieser erben können. 
+
+Scrum Tool besser nutzen -> Tasks richtig erstellen und auch den Status setzen. viele haben es vergessen oder gar nicht gemacht.
 
 

@@ -1,4 +1,4 @@
-# Verwendete Bibliotheken/Ressourcen
+# Verwendete Bibliotheken
 In diesem Abschnitt werden die wichtigsten Bibliotheken & Ressourcen erläutert welche wir in diesem Projekt verwendet haben. Alle aufzulisten würde den Rahmen sprengen und keinen Mehrwert für den Leser liefern.
 
 ## JDK 1.8.0_101

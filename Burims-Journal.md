@@ -1,1 +1,1 @@
-# Journal
+# Lernjournal von Burim Cakolli

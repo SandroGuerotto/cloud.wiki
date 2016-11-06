@@ -276,7 +276,7 @@ Das Projekt konnte auch in einem ausgewählten 5er Team realisiert werden, da wi
   
 Zu Beginn der Entwicklung, soll gleich ein .gitignore erstellt werden damit es keine Probleme mehr gibt. Sonst werden wieder editorspezifische Daten hochgeladen. Zudem müssen Ressourcen von Anfang an in der richtigen Grössen hochgeladen werden, wir haben jetzt das Problem, dass des Repository über 200MB gross ist, da immer wieder die Bilder neu gespeichert wurden (tatsächliche src Grösse 20MB).  
   
-Bei der Entwicklung sollen gleich bestimmt werden wie die Exceptions erstellt und verarbeitet werden. Es gab andauernd Änderungen, da entweder Klassen fehlten oder sie nicht richtig abgefangen werden konnten.  
+Bei der Entwicklung sollte gleich bestimmt werden wie die Exceptions erstellt und verarbeitet werden. Es gab andauernd Änderungen, da entweder Klassen fehlten oder sie nicht richtig abgefangen werden konnten.  
   
 Kommentare wurde nur selten oder am Schluss gemacht. Dies sollte eigentlich fortlaufend zur Entwicklung geschehen. Der Headerkommentar der Klasse muss immer auf dem neusten Stand sein, damit es klar ist, wer die Klasse erstellt hat, was sie macht und wer sie zuletzt verändert hat. Es bietet sich an eventuell die Kommentare über den Editor zu erstellen.
   

@@ -41,6 +41,40 @@ An diesem Tag fügte ich die Webview hinzu. Eine Webview ist ein ELement, in der
 ````private FadeTransition fadeIn = new FadeTransition(
     Duration.millis(1000)
 );````
+Dies war das erste Mal, dass ich mit Effekten in Java arbeitete. Dies war einfacher als ich dachte und ich weiss nun, wie dies funktioniert.
 ##03.10.2016
 ###Zeit anzeigen
+An diesem Tag erstellte ich zuerst eine Methode, welche die Zeit immer anzeigte. Für dies musste ich SimpleDateFormat und Calendar von Java benutzen. Damit sich die Zeit auch immer aktualisiert, erstellte ich einen Timer im initialize, welcher sich alle zwei Sekunden aktualisiert fügte einen Platform.runlater hinzu, da es sonst zu Exceptions im GUI kommen würde. Nachdem dies funktionierte, lagerte ich das ganze in eine eigene Klasse aus, damit der Code übersichtlicher und schöner wird. Die Klasse ist findet man hier: https://github.com/SandroGuerotto/cloud/commit/c0bd4ffff76be3efedad406f66910cb312c2b578
+Nach der Implementation wollte ich einen commit und einen push durchführen. Zum ersten Mal im Projekt bekam ich einen Konflikt, da jemand anderes noch etwa in meiner Klasse änderte. Damit sich der Konflikt auflöste, musste ich alles aller erstes einen merge ausführen, bei dem GitHub die beiden branches zusammenfügt. Somit lernte ich, wie man einen Konflikt lösen kann, falls zwei Personen gleichzeitig an der Klasse was ändern.
+##04.10.2016
+###ProgressIndicator
+Damit auch eine Person weiss, dass etwas geschieht, wenn er auf einen Button klickt, musste ich einen Ladekreis hinzufügen, der solange lädt, bis die Webview die Seite fertig geladen hat. Ich erstellte einen ProgressIndicator, der sich die ganze Zeit drehen sollte. Damit er nicht weiterhin sichtbar ist, nachdem die Webview geschlossen wird, musste ich diesen Code hinzufügen:
+```
+webEngine.getLoadWorker().stateProperty().addListener(
+      	       new ChangeListener<State>() {
+      	           public void changed(ObservableValue ov, State oldState, State newState) {
+      	              if (newState == State.SUCCEEDED) {
+      	                	pane_login.setVisible(true);
+      	               	fadeIn.play();
+      	                	progress.setVisible(false);
+      	                	
+      	             }
+      	       }
+   });
+```
 
+Dies ist ein ChangeListener der WebEngine, welcher schaut, ob sich was verändert hat bzw. ob die Seite fertig lud. Dies war das erste Mal, dass ich so einen benutzte und musste ein wenig herumspielen, bis es so funktionierte, wie ich wollte.
+##10.10.2016
+###verschiedene Hintergrundbilder
+Sandro Guerotto und ich überlegten uns, dass es ein tolles Feature wäre, wenn sich der Hintergrund stetig ändern würde. als erstes brauchte ich einige Bilder, diese nummerierte ich dann von 1-15 durch. Danach erstellte ich einen Zufallsgenerator, der mir eine Zahl von 1-15 ausgeben sollte und nachher das Bild mit der zufälligen Nummer als Bild darstellen soll:
+```
+Random r = new Random();
+    int low = 1;
+    int high = 15;
+    int result = r.nextInt(high-low) + low;
+    Image image = new Image("images/" +result+".jpg"); 
+```
+Leider war dies immer ein wenig komisch formatiert. Nach einiger Suche fand ich heraus, dass ich die Grösse automatisch festlegen musste:
+```BackgroundSize size = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, false, true);```
+Das ganze musste ich dann nur noch als Background festlegen:
+``` Background background = new Background(new BackgroundImage(image, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, size));```

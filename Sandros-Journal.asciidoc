@@ -4,7 +4,7 @@ Sandro Guerotto
 Version 2.0, 28.10.2016
 
 == Info
-Dieses Dokument beschreibt die wichtigsten Komponenten vom Lernprozess von Sandro Guerotto während des Moduls 426 an der Technischen Berufsschule Zürich. In diesem Modul wurde mit dem Vorgehensmodell Scrum entwickelt. (Agile Softwareentwicklung)  
+Dieses Dokument beschreibt die wichtigsten Komponenten vom Lern-/Arbeitsprozess von Sandro Guerotto während des Moduls 426 an der Technischen Berufsschule Zürich. In diesem Modul wurde mit dem Vorgehensmodell Scrum entwickelt. (Agile Softwareentwicklung)  
   
 Sprint und Reviews gibt es https://github.com/SandroGuerotto/cloud/wiki/Burims-Journal/[hier]
 

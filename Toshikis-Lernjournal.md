@@ -112,3 +112,13 @@ Ein weiteres Feature, welches ich Implementieren musste, war das Resizing des ga
 ```AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0"```
 Wenn dieser Code in den einzelnen GridPanes hinzugefügt wird, dann wird dies alle Elemente neue formatieren (Resizen).
 Nun hatte ich noch das Problem, dass bei den Einstellungen, die ganzen Grössenänderungen nicht durchführte. Ich wusste, dass es an dem StackPane lag, auf das ich mein Einstellungspane hatte. Damit sich dies auch änderte, änderte ich das StackPane in ein GridPane. Nach dieser Änderung funktionierte die ganze Grössenänderung.
+##Fazit
+Von diesem Modul konnte ich viel neues in Sachen Programmierung kennen lernen und auch anwenden. Ich lernte auch eine neue Art des Managements nämlich Scrum.
+
+Das eigentliche Projekt hätte auch in einem kleineren Team durchgeführt werden können, da einige nicht das lieferten, was sie eigentlich sollten. So kam es auch sehr häufig dazu, dass ich lange Zeit warten musste, bis ich weiter implementieren konnte, da ich Abhängig von diesen Sachen war. Am Schluss übernahm meistens eine andere Person die Aufgaben, sodass wir rechtzeitig fertig werden.
+
+Die Daily-Scrum-Meetings funktionierten besser als gedacht via Skype. Leider waren nur anfangs alle dabei. nach einiger Zeit beschränkte sich die Grösse der Teilnehmer auf die 5 Personen, welche auch wirklich implementiert hatten. 
+
+Was mir noch auffiel war, dass unser Projekt plötzlich über 200MB gross war. Dies lag am Verzeichnis von Github, da wir die ganze Zeit Bilder neu gespeichert wurden und diese immer wieder ins Verzeichnis aufgenommen wurden. Zudem kann man Dieses nicht löschen, da es ein wichtiger Bestandteil von GitHub ist.
+
+Was mir noch auffiel war, dass wir viele externe Jar-Files hatten, welche beim herunterziehen der neuesten Version oder beim Git-Clone immer neu eingebunden werden mussten. Dies war ziemlich mühsam und kostete auch Zeit. Das nächste Mal sollte ein Maven-Projekt erstellt werden, dass dies automatisch heruntergeladen werden, falls man diese als Dependencies angibt. Zudem werden auch die Abhängigkeiten (Falls ein Jar-File von einem anderen aus einer anderen Webseite abhängig ist) automatisch mit heruntergeladen. 

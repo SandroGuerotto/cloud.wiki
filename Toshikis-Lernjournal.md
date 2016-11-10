@@ -78,3 +78,37 @@ Leider war dies immer ein wenig komisch formatiert. Nach einiger Suche fand ich 
 ````BackgroundSize size = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, false, true);````
 Das ganze musste ich dann nur noch als Background festlegen:
 ```` Background background = new Background(new BackgroundImage(image, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, size));````
+##18.10.2016
+###Background auslagern
+Damit der Eventhandler nicht unübersichtlich wird und keinen Code beinhaltet, bei dem es sich gar nicht um Aufgaben dessen handeln, lagerte ich das Ganze mit den Hintergrund in eine eigene Klasse aus namens BackgroundWallpaper.java. Diese Klassse enthielt genau denselben Code. Nur wird dieser jetzt vom Eventhandler aufgerufen und nicht mehr ausgeführt.
+##03.11.2016
+###Passwort und Einstellungen
+Damit der User auch die Möglichkeit hat sein Passwort zu ändern und sonstige Einstellungen durchzuführen, wurde das Pane Einstellungen im FXML Code hinzugefügt, welche aufgerufen wird, wenn der User auf den Einstellungsbutton klickt. ZUdem wurde noch ein Pane hinzugefügt, in dem zwei Felder vorhanden sind: einmal für das alte Passwort und einmal für das Neue, welches man setzen will. Die ganze Eventhandlings wurden dann noch im Eventhandler hinzugefügt. Ich möchte hier noch ein Lob an Burim cakolli aussprechen, da ich durch seine Implementation das Passwort ganz einfach ändern konnte:
+```private void setPw(){
+ 	  if (txt_newPw.getText().isEmpty() || txt_oldPw.getText().isEmpty()){
+              errorlabel.setText("Beide Felder ausfüllen");
+          }else{
+             try {
+				controller.setUserPw(txt_oldPw.getText(), txt_newPw.getText());
+				pane_pwreset.setVisible(false);
+			} catch (UpdateUserPwErrorException e) {
+				errorlabel.setText("Falsches Passwort");  
+			}
+             }             
+          }```
+Wie man sieht, musste ich nur eine Methode aufrufen und zwei Parameter mitgeben, was mir die ganze Arbeit sehr vereinfacht hat. 
+Als nächstes erstellte ich eine ListView, in der alle Services des Users angezeigt werden sollten.
+##06.11.2016
+###Anzeige in der ListView
+Ich hatte grosse Mühe mit dem korrekten Anzeigen der Services, da es mit immer nur die Referenz zum Objekt zeigte. Damit dies nicht passierte, setzte ich mich mit Burim zusammen und lösten das Problem. Wir fanden heraus, dass wir dies so lösen konnten:
+```cell.setConverter(new StringConverter<CloudService>() {
+                public String toString(CloudService cloud) {
+                    return cloud.getName();
+}```
+Danach fügten wir noch Listener hinzu, damit man ganz einfach einen Doppelklick auf einen Service machen kann, und diesen dann bearbeiten konnte. Mit Enter wurde dieser dann geändert(Auch in der Datenbank). Den veränderten Code findet man hier: https://github.com/SandroGuerotto/cloud/commit/e6ed88b996db43f952f0f24cc7866fbcdc46b7ea unter list_services.setOnEditStart.
+##07.11.2016
+###Grössenänderung des Fensters
+Ein weiteres Feature, welches ich Implementieren musste, war das Resizing des ganzen Fenster (Wie sollen sich die einzelnen Elemente verhalten?). Sandro zeigte mir, wie er es bei seinem machte, was richtig simpel war. Man muss bei den GridPanes einfach nur die Grösse in Prozent angeben. Auf jeden Fall dachte ich, es sei einfach. Wie sich herausstellte funktionierte das nur, wenn man als Grundlage ein GridPane hat, jedoch hatte ich ein AnchorPane. Nach langer Recherche fand ich etwas, was mein bei den einzelene GridPanes hinzufügen musste:
+```AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0"```
+Wenn dieser Code in den einzelnen GridPanes hinzugefügt wird, dann wird dies alle Elemente neue formatieren (Resizen).
+Nun hatte ich noch das Problem, dass bei den Einstellungen, die ganzen Grössenänderungen nicht durchführte. Ich wusste, dass es an dem StackPane lag, auf das ich mein Einstellungspane hatte. Damit sich dies auch änderte, änderte ich das StackPane in ein GridPane. Nach dieser Änderung funktionierte die ganze Grössenänderung.

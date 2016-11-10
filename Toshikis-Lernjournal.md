@@ -75,6 +75,6 @@ Random r = new Random();
     Image image = new Image("images/" +result+".jpg"); 
 ```
 Leider war dies immer ein wenig komisch formatiert. Nach einiger Suche fand ich heraus, dass ich die Grösse automatisch festlegen musste:
-```BackgroundSize size = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, false, true);```
+````BackgroundSize size = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, false, true);````
 Das ganze musste ich dann nur noch als Background festlegen:
-``` Background background = new Background(new BackgroundImage(image, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, size));```
+```` Background background = new Background(new BackgroundImage(image, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, size));````

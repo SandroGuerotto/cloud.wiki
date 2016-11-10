@@ -54,12 +54,26 @@
 | Umgebung  | Eclipse Neon 2.1 |
 | Java Version  |Java 8 |
 | API  | Dropbox Core API  |
+| PMTool | Targetprocess |
+
 ##Einführung ins Modul 426
+
 ##Einführung in die agile Projektmanagementsmethode Scrum
+
 ##Projektvision
+
 ##Targetprocess
+
 ##Projekt
+
+###Definieren des Projektes
+
+###Systemvoraussetzungen
+
+###Projektmitglieder & Rollen
+
 ### Sprint 1
+
 #### Sprint Planning 1
 Das Sprint Planning 1 bestand darin die Planung selbst zu planen. Das mag sich komisch anhören, ist und war jedoch sehr Sinnvoll. Man beachte, dass wir lediglich 4 Lektionen Zeit pro Woche hatten, gemeinsame Dinge zu besprechen, planen und zu realisieren. Davon gingen immer einpaar Lektionen für allgemeine Informationen drauf und sonstigen Einrichtungen. Somit war es wichtig, Grundlegende Dinge wie die allgemeine Applikationsstruktur im ersten Sprint zu planen. 
 

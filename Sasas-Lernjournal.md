@@ -17,7 +17,17 @@
 * Meine Meinung
 
 ###Projektvision
+* Beschreibung
+* Spezifikation
+
 ###Targetprocess
+* Beschreibung
+* Anmeldung
+* Userinterface
+* Funktionen
+* Meinung über TP
+* Weiterempfehlen? 
+
 ###Projekt
 * Definieren des Projektes
 * Systemvoraussetzungen
@@ -27,6 +37,12 @@
 * Sprint 3
 
 ###Reflexion
+* Sprint 1
+* Sprint 2
+* Sprint 3
+* Ganzes Projekt
+* Tabelle: Was mache ich nächstes Mal besser?
+* Tabelle: Was muss das Team mit mir zusammen nächstes Mal besser machen?
 
 <hr>
 

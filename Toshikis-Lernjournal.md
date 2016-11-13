@@ -38,9 +38,11 @@ Heute fing ich mit den ersten Implementationen an. Da ich noch nicht genau wusst
 ##27.09.2016
 ###Implementation der ersten Events und des initialize
 An diesem Tag fügte ich die Webview hinzu. Eine Webview ist ein ELement, in der man eine Webseite anzeigen kann. Damit das anzeigen der Webview besser aussieht wurde eine FadeTransition implementiert, die das ganze Fenster verblässen lässt, bis das alles geladen wurde.
+
 ````private FadeTransition fadeIn = new FadeTransition(
     Duration.millis(1000)
 );````
+
 Dies war das erste Mal, dass ich mit Effekten in Java arbeitete. Dies war einfacher als ich dachte und ich weiss nun, wie dies funktioniert.
 ##03.10.2016
 ###Zeit anzeigen
@@ -49,6 +51,7 @@ Nach der Implementation wollte ich einen commit und einen push durchführen. Zum
 ##04.10.2016
 ###ProgressIndicator
 Damit auch eine Person weiss, dass etwas geschieht, wenn er auf einen Button klickt, musste ich einen Ladekreis hinzufügen, der solange lädt, bis die Webview die Seite fertig geladen hat. Ich erstellte einen ProgressIndicator, der sich die ganze Zeit drehen sollte. Damit er nicht weiterhin sichtbar ist, nachdem die Webview geschlossen wird, musste ich diesen Code hinzufügen:
+
 ```
 webEngine.getLoadWorker().stateProperty().addListener(
       	       new ChangeListener<State>() {
@@ -67,6 +70,7 @@ Dies ist ein ChangeListener der WebEngine, welcher schaut, ob sich was veränder
 ##10.10.2016
 ###verschiedene Hintergrundbilder
 Sandro Guerotto und ich überlegten uns, dass es ein tolles Feature wäre, wenn sich der Hintergrund stetig ändern würde. als erstes brauchte ich einige Bilder, diese nummerierte ich dann von 1-15 durch. Danach erstellte ich einen Zufallsgenerator, der mir eine Zahl von 1-15 ausgeben sollte und nachher das Bild mit der zufälligen Nummer als Bild darstellen soll:
+
 ```
 Random r = new Random();
     int low = 1;
@@ -74,16 +78,22 @@ Random r = new Random();
     int result = r.nextInt(high-low) + low;
     Image image = new Image("images/" +result+".jpg"); 
 ```
+
 Leider war dies immer ein wenig komisch formatiert. Nach einiger Suche fand ich heraus, dass ich die Grösse automatisch festlegen musste:
+
 ````BackgroundSize size = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, false, true);````
+
 Das ganze musste ich dann nur noch als Background festlegen:
+
 ```` Background background = new Background(new BackgroundImage(image, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, size));````
+
 ##18.10.2016
 ###Background auslagern
 Damit der Eventhandler nicht unübersichtlich wird und keinen Code beinhaltet, bei dem es sich gar nicht um Aufgaben dessen handeln, lagerte ich das Ganze mit den Hintergrund in eine eigene Klasse aus namens BackgroundWallpaper.java. Diese Klassse enthielt genau denselben Code. Nur wird dieser jetzt vom Eventhandler aufgerufen und nicht mehr ausgeführt.
 ##03.11.2016
 ###Passwort und Einstellungen
 Damit der User auch die Möglichkeit hat sein Passwort zu ändern und sonstige Einstellungen durchzuführen, wurde das Pane Einstellungen im FXML Code hinzugefügt, welche aufgerufen wird, wenn der User auf den Einstellungsbutton klickt. ZUdem wurde noch ein Pane hinzugefügt, in dem zwei Felder vorhanden sind: einmal für das alte Passwort und einmal für das Neue, welches man setzen will. Die ganze Eventhandlings wurden dann noch im Eventhandler hinzugefügt. Ich möchte hier noch ein Lob an Burim cakolli aussprechen, da ich durch seine Implementation das Passwort ganz einfach ändern konnte:
+
 ```private void setPw(){
  	  if (txt_newPw.getText().isEmpty() || txt_oldPw.getText().isEmpty()){
               errorlabel.setText("Beide Felder ausfüllen");
@@ -96,20 +106,25 @@ Damit der User auch die Möglichkeit hat sein Passwort zu ändern und sonstige E
 			}
              }             
           }```
+
 Wie man sieht, musste ich nur eine Methode aufrufen und zwei Parameter mitgeben, was mir die ganze Arbeit sehr vereinfacht hat. 
 Als nächstes erstellte ich eine ListView, in der alle Services des Users angezeigt werden sollten.
 ##06.11.2016
 ###Anzeige in der ListView
 Ich hatte grosse Mühe mit dem korrekten Anzeigen der Services, da es mit immer nur die Referenz zum Objekt zeigte. Damit dies nicht passierte, setzte ich mich mit Burim zusammen und lösten das Problem. Wir fanden heraus, dass wir dies so lösen konnten:
+
 ```cell.setConverter(new StringConverter<CloudService>() {
                 public String toString(CloudService cloud) {
                     return cloud.getName();
 }```
+
 Danach fügten wir noch Listener hinzu, damit man ganz einfach einen Doppelklick auf einen Service machen kann, und diesen dann bearbeiten konnte. Mit Enter wurde dieser dann geändert(Auch in der Datenbank). Den veränderten Code findet man hier: https://github.com/SandroGuerotto/cloud/commit/e6ed88b996db43f952f0f24cc7866fbcdc46b7ea unter list_services.setOnEditStart.
 ##07.11.2016
 ###Grössenänderung des Fensters
 Ein weiteres Feature, welches ich Implementieren musste, war das Resizing des ganzen Fenster (Wie sollen sich die einzelnen Elemente verhalten?). Sandro zeigte mir, wie er es bei seinem machte, was richtig simpel war. Man muss bei den GridPanes einfach nur die Grösse in Prozent angeben. Auf jeden Fall dachte ich, es sei einfach. Wie sich herausstellte funktionierte das nur, wenn man als Grundlage ein GridPane hat, jedoch hatte ich ein AnchorPane. Nach langer Recherche fand ich etwas, was mein bei den einzelene GridPanes hinzufügen musste:
+
 ```AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0"```
+
 Wenn dieser Code in den einzelnen GridPanes hinzugefügt wird, dann wird dies alle Elemente neue formatieren (Resizen).
 Nun hatte ich noch das Problem, dass bei den Einstellungen, die ganzen Grössenänderungen nicht durchführte. Ich wusste, dass es an dem StackPane lag, auf das ich mein Einstellungspane hatte. Damit sich dies auch änderte, änderte ich das StackPane in ein GridPane. Nach dieser Änderung funktionierte die ganze Grössenänderung.
 ##Fazit

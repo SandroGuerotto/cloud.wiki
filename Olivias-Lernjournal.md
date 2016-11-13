@@ -17,14 +17,18 @@ Heute hatten wir wieder ein Daily Scrum Meeting, wir haben uns vor Augen geführ
 
 ## Woche 6
 Heuet habe ich angefangen zu implementieren, da ich letzte Woche mit der Planung beschäftigt war. 
-Woche 7 
+
+## Woche 7 
 Das letzte Mal vor den Herbstferien besprechen wir die Aufgaben der kommenden Wochen und haben natürlich wieder ein Daily Scrum Meeting und unser Planning Poker. Ich bin zuständig dafür, dass ich in den Ferien die erste Version des Logins fertig programmiere, damit dieses dann implementiert werden kann.
-Woche 8 
+
+## Woche 8 
 Heute nach den Herbstferien, können wir die erste Version unseres Cloud – Dienstes zeigen. Die Ziele und Anforderungen haben wir in Tasks umgesetzte. Während den Ferien haben wir mehrere Skype Meetings gehabt, zwar konnten nicht immer alle teilnehmen, doch wir haben es geschafft, dass jedes Team Mitglied den aktuellen Stand mitbekam. Ich konnte mein Login fertig stellen, da ich in den Ferien nicht immer anwesend war und ein paar Tage frei hatte, konnte ich nicht so schnell sein wie die anderen. Trotzdem habe ich dies rechtzeitig fertig geschafft.
-Woche 9 
+
+## Woche 9 
 Heute haben wir ein Skype Meeting von Zuhause aus. Ich fand das ziemlich cool. Dort haben wir besprochen und mittels Screen sharing gezeigt, was wir in der vergangenen Woche gemacht haben.
 In dieser Woche habe ich einen neuen Task dazu erhalten. Ich bin jetzt zuständig, für das Blackboxtesting und gebe noch mal Gas. Da wir diese Woche aber noch ein paar Probleme hatten mit dem Code und der Verschlüsselungsklasse kann ich erst immer Verlauf der Woche anfangen zu testen.
-Woche 10 abschluss
+
+## Woche 10 Abschluss
 
 
 

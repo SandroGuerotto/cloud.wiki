@@ -1,5 +1,3 @@
-Tims Lernjournal
-==================
 Tim Meier
 13.11.2016
 

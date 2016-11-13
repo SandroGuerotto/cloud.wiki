@@ -29,7 +29,7 @@ Die Klasse wurde in 2 Gruppen an 7-8 Entwickler aufgeteilt. Direkt war klar, wel
 ==== Planung
 Zuerst mussten wir uns ein Scrumtool besorgen. TargetProcess erfüllte unsere Ansprüche und wir begannen mit der Erstellung der ersten User Stories und Tasks. Das Entwicklerteam teilten wir in drei Kategorien auf: GUI, Business Logik und Model / Database Logik. Ich entschied mit das GUI zu übernehmen, welches die Daten von den Cloudservices anzeigt. Bereits in den vorherigen Projekten habe ich einige Erfahrungen im Bereich JavaFX8 angesammelt. Die Planungsphase verlief sehr gut. Dabei wurde untereinander die Stärken, Schwächen, allfällige Probleme besprochen und bei Frage an der Wandtafel aufgezeigt und geklärt.
 
-=== Initialize Commit
+==== Initialize Commit
 Ich habe zu Beginn des Projekts das Repository erstellt und alle Teammitglieder eingeladen. Das Erstellen selbst war nicht schwierig. Doch die meisten Mitglieder hatten schon beim Clone Probleme gehabt. Mit IntelliJ geht das sehr einfach, das der Editor schon eine VCS eingebunden hat(Eclipse Neon auch). Zur Sicherheit benutze ich noch Git Tortoise. Ein Programm welches mit einem GUI die GitHub-Funktionen verarbeitet.
    
 Als Editor nutze ich IntelliJ, da es sehr gute Funktionen bietet und dazu eine eingebaute VCS(Version Control System).

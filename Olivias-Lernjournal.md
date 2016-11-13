@@ -76,37 +76,42 @@ In diesem Modul geht es darum, eine Software mit agilen Methoden mit Hilfe von S
 Scrum ist ein Vorgehensmodell des Projekt- und Produktmanagements und ist insbesondere ein Vorgehensmodell zur agilen Softwareentwicklung. 
 ## Was ist Scrum? 
 Wie schon erwähnt ist Scrum ein Vorgehensmodell für die Projektrealisierung. In einem Scrum Tema gibt es drei spezifische und wichtige Rollen. Zum einen ist das der Product Owner, dieser ist dafür zuständig fachliche Anforderung zu stellen und diese zu priorisieren.  Dann gibt es natürlich noch den ScrumMaster, dieser hat die Aufgabe den Prozess zu managen, allfällige Hindernisse zu beseitigen und das Team auf Trab zu halten. Zu guter Letzt, das Team. Das Team entwickelt das Produkt. 
+
 Die Anforderungen an das Produkt, werden in einer Liste (Product Backlog) gepflegt, erweitert und priorisiert. Der Arbeitsverlauf und die Arbeitsverteilung werden in kleineren „Tasks“ festgehalten und mit dem jeweils zuständigen Bearbeiter täglich aktualisiert und in einer weiteren Liste mit dem Sprint Backlog festgehalten.
 Während der verschiedenen Sprints arbeitet das Team die anstehenden Tasks ab. Das Team gleicht sich in einem täglichen „Daily Scrum Meeting“ ab und bespricht Standpunkte. Damit jedes Teammitglied den aktuellen Status kennt und weiss, was der andere bearbeitet hat.
+
 Am Ende des Sprints präsentiert das Team dem Product Owner das realisierte Produkt in einem sogenannten Sprint Review Meeting. 
+
 Die Aufgabe des ScrumMasters ist während des gesamten Prozesses dafür zu sorgen, dass Regeln eingehalten werden und der Status aller Tasks im Sprint Backlog von den jeweils zuständigen Team-Mitgliedern aktualisiert wird.
 Scrum basiert darauf, dass es wichtiger ist ein Projekt in mehrere Stücke zu unterteilen, wir essen ja auch ein Steak in kleinen Happen und nicht das ganze Stück auf einmal.
 Dabei fängt man am besten mit den wichtigen Teilen an und erledigt die weniger wichtigen später.
 Ein Pluspunkt der für die Spezifikationen von Scrum spricht ist zum einen, dass man sich in einem Projekt Meilensteine in der Entwicklung setzt. Die Qualität des Meilensteins wird jeweils so definiert, dass der Auftraggeber (Product Owner) immer erwartet werden darf, dass das in dem abgeschlossenen Sprint fertiggestellte Produkt Funktionalität aufweist und produktiv einsetzbar ist. 
 Der Entwicklungszyklus in Scrum kann durch drei Begriffe zusammengefasst werden: 
-Apply, Inspect, Adapt
+
+## Apply, Inspect, Adapt
 Apply: Anwenden
 -endlich starten
 -etwas entwickeln
 -aktiv eine Idee umsetzten
 -überprüfbare Fakten schaffen
-Inspect: Prüfen
+## Inspect: Prüfen
 -kritische Erfolgskontrolle
 -Fehler in Produkt und Prozess analysieren
-Adapt: Anfassen
+## Adapt: Anfassen
 -Spezifikation präzisieren
 -Prozess verbessern
 -ggf. alternativ vorgehen
 -auch mal (rechtzeitig) etwas „wegwerfen“
-Rollen 
+## Rollen 
 In diesem Abschnitt gehe ich nochmals expliziter auf die verschiedenen Rollen ein. 
-Pigs & Chickens
+## Pigs & Chickens
 In Scrum werden direkt am Prozess beteiligte Personen Pigs genannt. Aussenstehende heissen Chickens. Dies stammt ursprünglich von einem englischen Witz.
 A chicken and a pig were brainstorming.. 
 Chicken: Let’s start a restaurant!
 Pig: What would we call it?
 Chicken: Ham ‘n’ Eggs!
 Pig: No thanks. I’d be committed, but you’d only be involved!
+
 In jedem Scrum Projekt gibt es Mitglieder welche tatkräftig mitarbeiten und ein echtes Risiko auf sich nehmen „commited“, diese Leute nennt man Pigs.
 Dann gibt es noch die, welche gerne an dem Prozess beteiligt wären und auch gern mitreden, doch ansonsten eher unbeteiligt sind. Sie wollen gerne „involved“ sein. Diese werden daher „Chickens“ genannt. 
 

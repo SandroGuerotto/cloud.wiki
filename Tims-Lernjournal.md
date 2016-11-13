@@ -5,6 +5,7 @@
 * Umgebung: Eclipse Neon, Windows 8.1 
 * Java Version: Java 8, Version 109
 * https://tbz.tpondemand.com/RestUI/Board.aspx?acid=5D6AC326B4D272C23E446C28586BAF51#page=board/5690235471528931225&appConfig=eyJhY2lkIjoiNUQ2QUMzMjZCNEQyNzJDMjNFNDQ2QzI4NTg2QkFGNTEifQ== [Zu Targetprocess]
+* https://tbz.tpondemand.com/RestUI/Board.aspx?acid=5D6AC326B4D272C23E446C28586BAF51#page=board/5690235471528931225&appConfig=eyJhY2lkIjoiNUQ2QUMzMjZCNEQyNzJDMjNFNDQ2QzI4NTg2QkFGNTEifQ== [Tims Journal]
 * Datum: 13.11.2016
 
 ## Info

@@ -14,3 +14,5 @@ Dieses Dokument beschreibt die wichtigsten Komponenten vom Lern-/Arbeitsprozess 
 * https://github.com/SandroGuerotto/cloud/wiki/Sasas-Lernjournal[Sasas Journal]
 * https://github.com/SandroGuerotto/cloud/wiki/Toshikis-Lernjournal[Toshikis Journal]
 * https://github.com/SandroGuerotto/cloud/wiki/Tims-Lernjournal[Tims Journal]
+* https://github.com/SandroGuerotto/cloud/wiki/Olivias-Lernjournal[Olivias Journal]
+

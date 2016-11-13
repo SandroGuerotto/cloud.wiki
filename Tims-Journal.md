@@ -1,10 +1,10 @@
 # Tims Lernjournal
-Author: Tim Meier
-Scrumteam: Datalayer
-Targetprocess: https://tbz.tpondemand.com/RestUI/Board.aspx?acid=5D6AC326B4D272C23E446C28586BAF51#page=board/5690235471528931225&appConfig=eyJhY2lkIjoiNUQ2QUMzMjZCNEQyNzJDMjNFNDQ2QzI4NTg2QkFGNTEifQ==
-Umgebung: Eclipse Neon, Windows 8.1 
-Java Version: Java 8, Version 109
-Datum: 13.11.2016
+* Author: Tim Meier
+* Scrumteam: Datalayer
+* Targetprocess: https://tbz.tpondemand.com/RestUI/Board.aspx?acid=5D6AC326B4D272C23E446C28586BAF51#page=board/5690235471528931225&appConfig=eyJhY2lkIjoiNUQ2QUMzMjZCNEQyNzJDMjNFNDQ2QzI4NTg2QkFGNTEifQ==
+* Umgebung: Eclipse Neon, Windows 8.1 
+* Java Version: Java 8, Version 109
+* Datum: 13.11.2016
 
 ## Info
 Dieses Dokument beschreibt die wichtigsten Komponenten vom Lern-/Arbeitsprozess von Sandro Guerotto während des Moduls 426 an der Technischen Berufsschule Zürich. In diesem Modul wurde mit dem Vorgehensmodell Scrum entwickelt. (Agile Softwareentwicklung)  

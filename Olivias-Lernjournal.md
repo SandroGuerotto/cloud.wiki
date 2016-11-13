@@ -36,16 +36,15 @@ In dieser Woche habe ich einen neuen Task dazu erhalten. Ich bin jetzt zuständi
 
 
 ## Erreichte Ziele (Erfolge/Misserfolge)
-In diesem Modul habe ich gelernt, dass es in einem grossen Team schwieriger ist zu arbeiten als in einer zweier Gruppe. Mithilfe von Scrum konnten wir dann aus einer „eigentlich“ schwierigen Situation eine gut durchstrukturierte Situation machen. In Scrum lernt man Aufgabenverteilung und wie wichtig diese ist. Anfang des Moduls habe ich mir als Ziel gesetzt, dass ich meinen Beitrag mehr als genügend leisten werde und den anderen durch meine Unterstützung unter die Arme greifen werde. Das macht man doch so in einem Team oder? 
+In diesem Modul habe ich gelernt, dass es in einem grossen Team schwieriger ist zu arbeiten als in einer zweier Gruppe. Mithilfe von Scrum konnten wir dann aus einer „eigentlich“ schwierigen Situation eine gut durchstrukturierte Situation machen. In Scrum lernt man Aufgabenverteilung und wie wichtig diese ist. Anfang des Moduls habe ich mir als Ziel gesetzt, dass ich meinen Beitrag mehr als genügend leisten werde und den anderen durch meine Unterstützung unter die Arme greifen werde. 
 Zurückblickend denke ich, dass ich mein Ziel erreicht habe und einen Unterschied sehe im Vergleich zum Anfang. 
-Schwierigkeiten (Defizite, Hindernisse)
+Schwierigkeiten 
+## (Defizite, Hindernisse)
 Die grösste Schwierigkeit für mich, war eigentlich die Zeitplanung und die Einteilung, wann ich was machen muss. Ich musste meine Wochenplanung teils sehr einschränken, da die anderen Team Mitglieder um bestimmte Uhrzeiten Skye Meetings machen wollten. Ich hatte nicht immer Zeit aber, konnte mich informieren was besprochen wurde. 
-Zufriedenheitsgrad mit dem Arbeitsfortschritt
+## Zufriedenheitsgrad mit dem Arbeitsfortschritt
 Auf einer Skala von 1 bis 10 würde ich mir eine 7 geben. Ich bin zufrieden mit meiner geleisteten Arbeit. Ich fand dieses Modul 426, waren wieder viele intensive Wochen. Ich gebe mir eine 7, da ich nicht sehr zufrieden bin mit meiner Zeitplanung. Im Grunde genommen merke ich einen Fortschritt meiner Programmierkenntnisse und das ist für mich das Wichtigste.  
 ## Persönliche Motivation
 In diesem Modul hat es mir nicht an Motivation gefehlt, mir hat es sehr Spass gemacht, Neues zu lernen. Es war eine tolle Erfahrung, da wir ja einen „Kundenauftrag“ hatten vom Product Owner und seinen Erwartungen gerecht werden mussten. Ich bin gespannt wie das Endergebnis aussieht und wie es die anderen empfunden haben. 
-Persönliches Befinden
-Ich fühlte mich die ganze Zeit über eigentlich sehr wohl in meinem Team. Ab und zu gab es ein paar Auseinandersetzungen, doch das legte sich schnell wieder. Bei einem grösseren Team, kann man halt nicht allen gerecht werden. Durch die viele Kommunikation unter einander und den Skype Meetings auch in den Ferien, konnte ich meine Kollegen wieder besser kennenlernen und auch sehen, wie sie an ein Projekt herangehen.
 
 
 ## Verbesserungsmöglichkeiten

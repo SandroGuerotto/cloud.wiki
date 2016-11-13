@@ -12,21 +12,13 @@
 * Rollen
 * Artefakte
 * Meetings
-* Regeln und Prinzipien
+* Prinzipien und Regeln
 * Mein Bezug in der Praxis
 * Meine Meinung
 
 ###Projektvision
 * Beschreibung
 * Spezifikation
-
-###Targetprocess
-* Beschreibung
-* Anmeldung
-* Userinterface
-* Funktionen
-* Meinung über TP
-* Weiterempfehlen? 
 
 ###Projekt
 * Definieren des Projektes
@@ -57,20 +49,142 @@
 | PMTool | Targetprocess |
 
 ##Einführung ins Modul 426
-
+###Definition Modul 426
+In diesem Modul geht es darum, die Projektmanagementmethode "SCRUM" kennenzulernen und es in einem Projekt einzusetzen. Das Modul wird mithilfe eines Projektes abgeschlossen. Das Projekt wird sein, eine Cloud-Software zu realisieren, die die eigenen Daten verschlüsseln kann und entschlüsseln, damit man eine gewisse Sicherheit auch auf einer Cloud-Ebene hat.
+###Besonderheit des Moduls
+Das Modul ist noch relativ neu und wir sind die ersten, die es absolvieren werden. Dazu ist das erstes Mal, dass man ein Modul über eine agile Projektmanagementmethode macht.
+###Kompetenzen
+https://bscw.tbz.ch/bscw/bscw.cgi/21619051?op=preview&back_url=21221677
 ##Einführung in die agile Projektmanagementsmethode Scrum
+
+###Beschreibung Scrum
+
+###Agiles Manifest
+„Wir suchen nach besseren Wegen, Produkte zu entwickeln, indem wir es selbst praktizieren und anderen dabei helfen, dies zu tun.“
+* Individuen und Interaktionen haben Vorrang vor Prozessen und Werkzeugen.
+* Funktionsfähige Produkte haben Vorrang vor ausgedehnter Dokumentation.
+* Zusammenarbeit mit dem Kunden hat Vorrang vor Vertragsverhandlungen.
+* Das Eingehen auf Änderungen hat Vorrang vor strikter Planverfolgung.
+
+Wir erkennen dabei sehr wohl den Wert der Dinge auf der rechten Seite an, wertschätzen jedoch die auf der linken Seite noch mehr.
+
+###Rollen
+
+####Scrum-Master
+Agile Prozesse zeichnen sich - deshalb auch diese Bezeichnung - durch eine hohe Dynamik aus. Damit der Prozeß zielgerichtet verläuft und aus Dynamik nicht Chaos wird, gibt es den ScrumMaster. Er ist sozusagen die Seele des Prozesses und sorgt dafür, daß die Regeln eingehalten werden.
+Aufgaben:
+* Trägt die Verantwortung für den Scrum-Prozess und dessen korrekte Implementation
+* Ist ein Vermittler und Unterstützer
+* Strebt maximalen Nutzen und ständige Optimierung an
+* Beseitigt Hindernisse
+* Sorgt für Informationsfluss zwischen Product Owner und Team
+* Moderiert die Scrum-Meetings
+* Hat Aktualität der Scrum-Artefakte (PB, SB, BC) im Blick.
+* Schützt das Team vor unberechtigten Eingriffen während des Sprints.
+
+####Product Owner
+Immer, wenn Software entwickelt wird - egal ob im Kundenprojekt oder für ein Standardprodukt - gibt es einen Auftraggeber, der die fachliche Sicht vertritt, Anforderungen stellt und die spätere Umsetzung seiner Wünsche im Hinblick auf Funktionalität, Benutzbarkeit (Usability), Performanz und Qualität beurteilt. In Scrum ist das der Product Owner.
+Aufgaben:
+* Pflege des Product Backlogs
+* Vertritt die fachliche Auftraggeber Seite und somit sämtliche Stakeholders
+* priorisiert die Product Backlog Items so, daß der Business Value des Produkts maximal wird und die Möglichkeit     früher Releases von Kernfunktionalität besteht, um einen schnellen Return on Investment zu erreichen
+* Wohnt nach Möglichkeit den Daily Scrums bei, um sich zu informieren (passiv).
+* Steht für Rückfragen des Teams bereit.
+
+####Team
+Das Scrum-Team, meistens kürzer einfach Team genannt, steht im Zentrum des Scrum-Prozesses, weil es für die Umsetzung der Anforderungen in Produktfunktionalität sorgt. Das Team insgesamt ist einer von drei Managern in Scrum.
+
+###Artefakte
+
+####Product Backlog
+Das Product Backlog ist eine Liste von Anforderungen an das Produkt. Es ist dynamisch und wird ständig weiterentwickelt. Alle Arbeiten die das Team tätigt, kommen vom Ursprung aus dem Product Backlog. Der Product Owner ist für die Pflege verantwortlich. Dazu priorisiert er alle Einträge dazu.
+Zu Beginn des Projektes enthält es nur Standard Anforderungen und wird im Laufe des Projektes abgefüllt. Die Priorisierung der Einträge erfolgt durch viele Gesichtspunkte wie: wirtschaftler Nutzen, Risiko und Notwendigkeit. Die Einträge mit den höchsten Priorisierungen werden im erst nächsten Sprint umgesetzt. 
+
+#####Product Backlog Item
+Ein Product Backlog Item ist ein Eintrag im Product Backlog. Das Item kann wie folgt diese verschiedenen Dinge sein: Use Cases, Epics, User Stories oder sogar auch Bugs und Verpflichtungen (chores). Hier ist ein Beispiel der Daten im Item:
+* Beschreibung: Ziel des Items.
+* Schätzung: das Team muss schätzen, wie viel Aufwand dieses Item benötigt, um es zu vollenden.
+* Ordnung: Priorisierung des Items. Sprint Backlog
+Das Sprint Backlog ist die aktuelle Liste, von den zu erledigenden Aufgaben. Sie enthält die Items aus dem Product Backlog, die für den Sprint ausgewählt wurden und die dafür nötigen Aufgaben (Entiwcklung, Test, Doku). Das Sprint Backlog wird laufend nach der Erledigung der Aufgaben vom Team aktualisiert.
+
+####Sprint Burndown Chart
+Ist eine grafische Darstellung für den verbleibenden Aufwand eines Projektes.
+
+####Product / Release Burndown Chart
+Product Burndown Chart zeigt die Story Points der jeweiligen User Stories an, ob sie neu sind, noch zu erledigen sind oder auch gelöscht wurden.
+
+####Userstories
+Product Backlog Items, die so im Scrum-Board definiert worden sind, dass man jeweils verschiedene Tasks daraus bielden kann.
+
+###Meetings
+
+####Sprint Planning
+Zu Beginn jedes Sprints findet als Kick-Off das Sprint Planning Meeting statt. Es dauert einen Tag (Time-Box 8 Std.) und dient dazu, die Arbeit für das Scrum-Team um darauffolgenden Sprints zu definieren. Ein Planning besteht immer aus zwei Meetings, in einem wird das "was" definiert und im anderen das "wie".
+
+####Sprint Execution
+Sprint Execution ist die Zeit, in welcher man die man braucht u malle Features zu erledigen.
+
+####Daily Scrum
+Das Daily Scrum Meeting findet an jedem Arbeitstag statt. Es dauert nicht länger als 15 Minuten (Time-Box) und dient zum Informationsaustausch.
+
+####Sprint Review Meeting
+Am Ende des Sprints präsentiert das Team dem PO und allen interessierten Stakeholders das Ergebnis seiner Arbeit, live auf einem System und sammelt jedes Feedback. Dieses Meeting dauert 4h (Time-Box).
+
+####Sprint Retrospective Meeting
+Das Team diskutiert im Retro rückblickend den zu Ende gegangenen Sprint und überlegt sich, was weshalb gut oder schlecht gelaufen ist und was man tun könnte, um den nächsten Sprint produktiver und angenehmer zu machen.
+
+####Backlog Grooming
+Der Zweck des Backlog Refinement ist es, die Product Backlog Items im Product Backlog so vorzubereiten, damit man den nächsten Sprint starten kann. Die Items sind meistens die oberst priorisierten Momentan.
+
+###Prinzipien und Regeln
+
+####eXtreme Programming
+Eine Methode, die das Lösen von Programmieraufgaben in den Vordergrund der Softwareentwicklung stellt und dabei ein formalisiertes Vorgehen geringer Bedeutung zumisst (Dokumentationen).
+
+####Test-Driven Development
+Die eine testgetriebenen Entwicklung erstellt der Programmierer Software-Test konsequent vor den zu testenden Komponenten.
+
+####Refactoring
+Refactoring verlangsamt die Alterung von Software, im Idealfall stoppt es sie sogar. Bereits gereifte Software kann mit Refactoring verjüngt werden. Dies geschieht, indem der Code kontinuierlich „aufgeräumt“ wird. 
+
+####Pair programming
+Pair programming bedeutet, dass bei der Erstellung des Quellcodes jeweils zwei Programmierer an einem Rechner arbeiten. Ein Programmierer schreibt den Code, während der andere über die Problemstellungen nachdenkt, den geschriebenen Code kontrolliert so wie Probleme, die ihm dabei auffallen, sofort anspricht.
+Eine Voraussetzung für Pair programming ist ein gemeinsam vereinbarte Programmierstill des gesamten Teams.
+
+###Mein Bezug in der Praxis
+In der Praxis wende ich Scrum effektiv an, seit dem Anfang des Lehrjahres. Aber in meiner Abteilung wird Scrum nicht 100% genau angewendet, sondern meistens auch bisschen abgewiechen. Wie zum Beispiel, kontrolliert der Abteilungschef, der gleichzeitig auch unser Product Owner ist, meistens die Anzahl Einheiten die wir in einem Projekt gearbeitet haben und drängt uns sogar manchmal mehr oder weniger zu tun. Ich habe mehrmals meinen Praxisausbildner gefragt, wieso wir es nicht knallhart durchführen und er meinte: "Uns sind manchmal auch die Hände gebunden".
+
+###Meine Meinung
+Meiner Meinung nach ist Scrum ein recht gescheite Projektmanagementmethode, weil man von einer blassen Fantasie zu einem Produkt kommen kann. Dazu verbessert sich die Produktivität und Zufriedenheit der Mitarbeiter, was heutzutage in einem Grossbetrieb gerne gesehen wird.
 
 ##Projektvision
 
-##Targetprocess
+###Beschreibung
+Unser Ziel war, in zwei Gruppen, eine Software zu erstellen, die eine gewisse Sicherheit der eigenen Daten in verschiedenen Clouds bereitstellt. Dafür haben wir uns mal spezifisch auf "Dropbox" geeinigt für einen Piloten. Unser Ziel war, eine Desktop-App zu erstellen und eine normale Handy-App zu erstellen. Wir haben uns dafür in zwei Gruppen aufgeteilt.
+
+###Spezifikation
+* Desktop-App
+* Connection zu Dropbox
+* Download & Upload
+* Verschlüsselung
+* Eine zentrale Datenbank mit den Usern
 
 ##Projekt
 
-###Definieren des Projektes
-
-###Systemvoraussetzungen
-
 ###Projektmitglieder & Rollen
+
+||||
+| ------------- | ------------- | ------------- |
+| Entwickler  | Team  | Rolle |
+| Burim | Datalayer | Scrum-Master |
+| Toshiki | GUI | Team |
+| Sasa |Businesslayer | Team |
+| Sandro | GUI | Team |
+| Olivia | GUI | Team |
+| Florian | Businesslayer | Team |
+| Floriana | Businesslayer | Team |
+| Tim | Datalayer | Team |
+| Herr Frey | - | Product Owner |
 
 ### Sprint 1
 
@@ -217,4 +331,47 @@ Insides <br>
 
 ###Quelle
 Quelle: https://github.com/SandroGuerotto/cloud/wiki/Burims-Journal
+
 ##Reflexion
+
+###Sprint 1
+####Was lief gut?
+Es war der Anfang des Projektes. Am Anfang kann man nicht genau sagen, ob es gut gelaufen ist oder nicht, weil wir alle relativ neu mit Scrum gearbeitet haben.
+
+####Was lief schlecht?
+Also was ich bemerkt habe, dass ein paar Mitarbeiter nicht richtig bei der Sache waren. Deshalb viele Userstorys von einer Person bearbeitet worden ist.
+
+####Verbesserungspotential
+Mitarbeiter bewusst machen, dass Scrum auch selbstständigkeit beruht, also nicht jeder auf einen Task warten muss, sondern auch selber dafür sorgen sollte, eine neue Verbesserung einzufügen.
+
+###Sprint 2
+####Was lief gut?
+In diesem Scrum lief es schon eindeutig besser. Alle wussten genau was sie zu tun haben. Dazu haben ich auch mehr über die Methode Scrum kennengelernt. Ich habe mich meistens zusätzlich dazu gekümmert, dass alle Userstorys und Task eine Beschreibung hatten und dass das Scrum-Board gut aussieht. Ich habe auch noch ein paar Dokumente erstellt, die uns dabei weiterhelfen, verschiedene Meetings festzuhalten (Review Dokument).
+
+####Was lief schlecht?
+Wie im vorherigen Sprint, hatten wir wieder mal das Problem, dass ein paar Mitarbeiter relativ wenig für das Projekt gearbeitet haben und deswegen wieder verschiedene einzelne Mitarbeiter mehrere Tasks/Userstorys selber beenden mussten, was in meinen Augen nicht der Sinn der Sache wäre. Doch wir mussten uns an den Release-Termin halten. Wir haben wegen diesem Punkt eine zentrale Userstory nicht beenden können.
+
+####Verbesserungspotential
+Wie im folgenden Sprint, den anderen bewusst machen, dass nicht nur die, die am besten programmieren können, auch die, die die Projekt erledigen müssen. Sondern alle am gleichen Strang ziehen.
+###Sprint 3
+####Was lief gut?
+Gut lief, dass die Applikation an sich funktioniert. Ich musste zusammen mit Sandro und Toshiki nur gewisse Kleinigkeiten ändern. Ansonsten habe ich mich konzentriert, dass Target Process Board aufzuräumen und gewisse Scrum Dokumente zu erstellen. Dazu habe ich noch ein neues Testingprotokoll erstellt.
+
+####Was lief schlecht?
+Schlecht lief, dass die einte Userstory immer noch nicht abgehackt werden kann, weil dieses Feature noch nicht funktioniert, bzw. einfach zu realisieren ist.
+
+####Verbesserungspotential
+-
+###Ganzes Projekt
+####Was lief gut?
+Die Projektmanagementmethode an sich lief eigentlich generell gut. Wir haben uns alle darangewöhnt und mögen es auch so zu arbeiten. In meiner Arbeit des Projektes verlief es auch relativ gut. Die Hauptfeatures der Dropbox-Connection hat funktioniert (was auch mein Task war vom 1-2 Sprint). Später im dritten Sprint verlief es für mich eigentlich am besten, alle haben ihren Teil gemacht (Userstorys beschrieben, Tasks beschrieben etc.)
+####Was lief schlecht?
+
+Schlecht lief, dass wir gewisse Userstories nicht erledigen konnten. Dazu konnten wir das Burndownchart nicht konstant halten, weil wir alle immer etwa am Samstag-Sonntag die Tasks/Userstories auf eine neue Stufe getan haben.
+####Verbesserungspotential
+
+Für das nächste Projekt werde ich persönlich dafür sorgen, dass das Task-Board oder allgemein das PM-Tool mehr gebraucht wird und auch im Fokus von allem steht, weil dort die zentralen Features für den nächsten Release stehen und auch erledigt sein müssen.
+
+###Tabelle: Was mache ich nächstes Mal besser?
+
+###Tabelle: Was muss das Team mit mir zusammen nächstes Mal besser machen?

@@ -4,7 +4,8 @@ In dieser Lernreflektion geht es einzig und allein um das vergangene Modul 426 b
 
 ## Woche 1
 In dieser Woche haben wir mit dem neuen Modul gestartet, dies bedeutet uns wurde von Herr Frey das neue Thema erklärt. Für die nächsten paar Wochen werden wir das Thema Scrum bearbeiten und in Scrum Teams ein Produkt realisieren. Heute geht es erstmal darum das Theorie Script durchzulesen, welches auf dem BSCW liegt.
-Woche 2
+
+## Woche 2
 An diesem Tag waren wir im Cern in Genf.
 
 ## Woche 3

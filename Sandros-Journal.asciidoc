@@ -22,7 +22,7 @@ Sprint und Reviews gibt es https://github.com/SandroGuerotto/cloud/wiki/Burims-J
 === Modulstart
 Zum Start des Moduls wurde uns das Prinzip von Scrum näher erläutert. Zusätzlich erhielten wir ein Dokument, indem das Vorgehensmodell äußerst ausführlich beschrieben wurde. Dieses Dokument galt es durchzulesen um danach gemeinsam in der Klasse Fragen zu klären. Persönlich fand ich das Dokument schwierig zu verstehen, da es sehr viel Neues gab, auch teils kompliziert erklärt wurde und ich hatte zu wenig Zeit. Mit dem danach folgenden Wahr/Falsch-Quiz konnte ich Scrum besser verstehen. Ich habe gemerkt, dass ich in meiner Firma auch Elemente von Scrum nutze und konnte somit auch mein Wissen weitergeben. Später gab es ein Kennenlernen in der Klasse. Es wurden bestimmte Fragethemen von André Frey vorgegeben und wir mussten diese dann untereinander mit einer persönlichen Antwort beantworten. Zum Schluss gab es ein sogenanntes Scrambling, welches im Rugby üblich ist. Dieses "Gedränge" und das Kennenlernen kann nächstes Mal weggelassen werden, da es nicht ernst genommen wird und somit ergibt sich kein gutes Resultat.
 
-== 30.08.2016
+== 06.09.2016
 === Teambildung
 Die Klasse wurde in 2 Gruppen an 7-8 Entwickler aufgeteilt. Direkt war klar, welche Gruppe die Smartphone App(in C#) entwickelt und wer die Desktop App(in Java). Ich schloss mich sogleich mit Burim Cakolli, Tim Meier und Toshiki Hennig zusammen, da ich bislang sehr gute Erfahrungen machen konnte mit deren Arbeitsmoral. Da wir drei bis vier weitere Entwickler brauchten, nahmen wir noch Sasa Markovic, Olivia Pawlowitz, Floriana Gashi und Florian Becher in unser Team auf. Burim Cakolli übernahm die Rolle als Scrummaster. Ich war sehr zuversichtlich, dass Burim diese Rolle sehr gut umsetzen kann.
 

@@ -32,7 +32,7 @@ Zuerst mussten wir uns ein Scrumtool besorgen. TargetProcess erfüllte unsere An
 ==== Initialize Commit
 Ich habe zu Beginn des Projekts das Repository erstellt und alle Teammitglieder eingeladen. Das Erstellen selbst war nicht schwierig. Doch die meisten Mitglieder hatten schon beim Clone Probleme gehabt. Mit IntelliJ geht das sehr einfach, das der Editor schon eine VCS eingebunden hat(Eclipse Neon auch). Zur Sicherheit benutze ich noch Git Tortoise. Ein Programm welches mit einem GUI die GitHub-Funktionen verarbeitet.
    
-Als Editor nutze ich IntelliJ, da es sehr gute Funktionen bietet und dazu eine eingebaute VCS(Version Control System).
+Als Editor nutze ich IntelliJ, da der Editor sehr gute Funktionen bietet und dazu eine eingebaute VCS(Version Control System) hat.
 
 == 20.09.2016
 ===  FXML erstellt und Eventhandler
